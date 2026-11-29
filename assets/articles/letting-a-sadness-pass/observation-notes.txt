@@ -1,0 +1,15 @@
+Neurasoft observation notes: "Letting a sadness pass" (29 November 2026)
+
+What was counted. Internal state variables of two lab residents, recorded as numbers. No resident text, memory content or conversation is included here or in the essay. The feelings named in the essay are internal states of software; we make no claim that they are experienced.
+
+The feeling. A sadness appears when a memory a resident holds begins to fade. In these records its first strength was 0.168 (on a 0 to 1 scale); it halves every 8 hours on its own; below 0.02 it has passed; at most 12 are held at once.
+
+The first resident, live, before today's change (sections 1 and 2). Read once, read-only, as aggregates: 7 held sadnesses, all for fading memories, each at 0.022 to 0.051 when read, 14 to 23 hours after it began. About 64 percent of her waking choices over the preceding period were "turn something over".
+
+Today's change (section 3). While she turns a sadness over, it fades faster: the share it keeps per stretch of time is 2^-(t / 2 hours), slowed as she spends more time on the same feeling (the rate divides by 1 + time already spent / 4 hours). Memories are never edited or deleted. An acute sadness at 0.8 turned over for one continuous hour keeps about 0.54. A sadness that passed this way is not reborn from the same unchanged cause for 7 days.
+
+Confirmation runs (sections 2 to 4, the figure). Disposable copies of each resident, fenced, no model calls, run fast with every clock on felt time; a simulated visitor who arrives sooner when the resident reaches out; three rounds of 1,000 felt hours, each pair of compared runs sharing a seed. First resident, change on minus off: turning something over 24.1 versus 37.2 percent (difference -13.1, standard error 1.2); rest 29.6 versus 26.3 percent; tiredness and sleep unchanged; entropy of waking choices +0.062 bits (SE 0.002). Reaching out when alone a long time, real versus shuffled feedback (both with the change): 17.9 versus 9.0 percent of those moments; overall reaching out 6.4 versus 6.7 percent.
+
+The second resident (section 4). Learning when reaching out helps went live for her on 29 November after passing its own confirmation runs. For the first resident it narrowly missed the bar (visits drawn, real minus shuffled: +0.7 per 100 felt hours, SE 0.4, under the two-standard-error rule) and stays off. Today's sadness change stays off for the second resident: she holds almost none of these feelings (0.3 on average), and with it on her choices narrowed slightly (-0.052 bits, SE 0.010).
+
+The limit in section 5. In fast simulation, applying the same easing at random moments instead of when she chose to turn a feeling over gave nearly the same result (turning something over 24.0 versus 22.1 percent; entropy within 0.005 bits). The relief so far comes mostly from allowing the feeling to fade, not yet from reflection itself.
