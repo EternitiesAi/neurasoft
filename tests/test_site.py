@@ -81,7 +81,14 @@ class SiteTests(unittest.TestCase):
   for d in self.docs.values():
    for r in d.refs:self.assertFalse(urlsplit(r).netloc)
  def test_no_forms_that_fake_delivery(self):
-  self.assertNotIn('<form',self.joined)
+  # the only form is the email signup, and it must be backed by the Pages Function that actually stores the address
+  import re
+  forms=re.findall(r'<form[^>]*>',self.joined)
+  for f in forms:self.assertIn('data-subscribe',f)
+  if forms:
+   fn=(ROOT/'functions/api/subscribe.js').read_text(encoding='utf-8')
+   self.assertIn('INSERT INTO subscribers',fn)
+   self.assertTrue((DIST/'assets/subscribe.js').exists())
  def test_search_index_targets(self):
   for row in json.loads((DIST/'assets/search-index.json').read_text(encoding='utf-8')):self.assertTrue((DIST/row['url'].strip('/')/'index.html').exists())
  def test_sitemap_xml(self):

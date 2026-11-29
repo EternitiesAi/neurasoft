@@ -1,5 +1,8 @@
 {
   "name": "neurasoft-research",
   "pages_build_output_dir": "./artifacts/cloudflare",
-  "compatibility_date": "2026-09-16"
+  "compatibility_date": "2026-09-16",
+  "d1_databases": [
+    { "binding": "DB", "database_name": "neurasoft-subscribers", "database_id": "6eed0798-4636-4d6c-80db-c7f5dd35c667" }
+  ]
 }

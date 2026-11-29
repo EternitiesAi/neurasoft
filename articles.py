@@ -17,6 +17,26 @@ import article_voyager
 
 CSS = '<link rel="stylesheet" href="/assets/articles.css">'
 FEED = '<link rel="alternate" type="application/rss+xml" title="Neurasoft articles" href="/articles/feed.xml">'
+SUBSCRIBE_JS = '<script src="/assets/subscribe.js" defer></script>'
+
+
+def subscribe_block(source):
+    """The email signup (functions/api/subscribe.js stores it in D1). One per page; works with the site's strict CSP via fetch."""
+    return (f'<section class="subscribe wrap" id="subscribe" aria-labelledby="subscribe-title"><div class="subscribe-inner">'
+            f'<p class="eyebrow">Stay with the residents</p><h2 id="subscribe-title">New articles and updates, by email</h2>'
+            f'<p>Field notes when they are published, and an occasional letter on how the residents are growing. Nothing else, and you can leave any time.</p>'
+            f'<form class="subscribe-form" data-subscribe data-source="{E(source, quote=True)}" novalidate>'
+            f'<label for="subscribe-email" class="visually-hidden">Email address</label>'
+            f'<input id="subscribe-email" type="email" name="email" autocomplete="email" placeholder="you@example.com" required>'
+            f'<button type="submit" class="button">Subscribe</button>'
+            f'<fieldset class="subscribe-topics"><legend class="visually-hidden">What to receive</legend>'
+            f'<label><input type="checkbox" name="articles" checked> New articles</label>'
+            f'<label><input type="checkbox" name="newsletter" checked> The newsletter</label></fieldset>'
+            f'<label class="subscribe-consent"><input type="checkbox" name="consent" required> Send me these emails. Neurasoft keeps only my address and these choices.</label>'
+            f'<input type="text" name="website" tabindex="-1" autocomplete="off" class="subscribe-hp" aria-hidden="true">'
+            f'<p class="subscribe-status" role="status" aria-live="polite"></p></form>'
+            f'<noscript><p>Subscribing by email needs JavaScript. You can follow the <a href="/articles/feed.xml">RSS feed</a> instead.</p></noscript>'
+            f'<p class="subscribe-alt">Prefer a feed reader? <a href="/articles/feed.xml">Subscribe by RSS</a>.</p></div></section>')
 
 
 def load_articles(root, today=None):
@@ -170,13 +190,13 @@ def finish(b):
                 body += '<figure><a href="/assets/articles/' + a['slug'] + '/' + s['figure'] + '.svg">' + picture(a,s['figure'],s['figure_alt']) + '</a><figcaption>' + E(s['caption']) + ' Tap the diagram to view it full size.</figcaption></figure>'
         body += '<section class="dispatch-sources"><h2>Sources & further reading</h2><ol>'
         body += ''.join(f'<li id="source-{s["id"]}"><a href="{E(s["url"],quote=True)}">{E(s["title"])}</a><br>{E(s["note"])}</li>' for s in a['sources'])
-        body += f'</ol><p class="dispatch-editorial">{E(a["editorial_note"])}</p><p><a href="{route(a)}article.md">Read as Markdown</a> · <a href="/articles/">All dispatches</a> · <a href="/articles/feed.xml">RSS feed</a></p></section></article>'
+        body += f'</ol><p class="dispatch-editorial">{E(a["editorial_note"])}</p><p><a href="{route(a)}article.md">Read as Markdown</a> · <a href="/articles/">All dispatches</a> · <a href="/articles/feed.xml">RSS feed</a></p></section></article>' + subscribe_block('article:' + a['slug'])
         extras = article_reflections.ASSETS if any('reflection' in s for s in a['sections']) else ''
         if any('thought_experiment' in s for s in a['sections']):
             extras += article_continuity.ASSETS
         if any('voyager_lab' in s for s in a['sections']):
             extras += article_voyager.ASSETS
-        b.shell(route(a), a['title'], a['summary'], body, 'journal', extra=CSS+FEED+extras, article=True)
+        b.shell(route(a), a['title'], a['summary'], body, 'journal', extra=CSS+FEED+SUBSCRIBE_JS+extras, article=True)
         dest = b.OUT / route(a).strip('/')
         text = (dest/'index.html').read_text(encoding='utf-8')
         if any('voyager_lab' in s for s in a['sections']):
@@ -210,7 +230,7 @@ def finish(b):
             packet['facebook_post'] = a['facebook_post']+'\n'+b.BASE+route(a)
         (dest/'grok-packet.json').write_text(json.dumps(packet,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     cards = ''.join(f'<article class="dispatch-card"><a href="{route(a)}">{picture(a,a["hero"],a["hero_alt"])}</a><div><p class="dispatch-meta">{a["date"]} · {E(a["kind"])}</p><h2><a href="{route(a)}">{E(a["title"])}</a></h2><p>{E(a["summary"])}</p></div></article>' for a in articles)
-    b.shell('/articles/','Dispatches','Illustrated essays on minds, machines, and the questions that stay with us.',b.page_hero('Neurasoft / Dispatches','Stay curious.','Illustrated essays on minds, machines, and the questions that stay with us.','Dispatches')+'<div class="dispatch-list">'+cards+'<a href="/articles/feed.xml">Subscribe by RSS</a></div>','journal',extra=CSS+FEED)
+    b.shell('/articles/','Dispatches','Illustrated essays on minds, machines, and the questions that stay with us.',b.page_hero('Neurasoft / Dispatches','Stay curious.','Illustrated essays on minds, machines, and the questions that stay with us.','Dispatches')+subscribe_block('articles-index')+'<div class="dispatch-list">'+cards+'<a href="/articles/feed.xml">Subscribe by RSS</a></div>','journal',extra=CSS+FEED+SUBSCRIBE_JS)
     a=articles[0]
     feature=f'<section class="dispatch-feature wrap" aria-label="Latest article"><div class="dispatch-feature-inner"><div><p class="eyebrow">Fresh from Neurasoft</p><p class="dispatch-label">{a["date"]} · {E(a["kind"])}</p><h2><a href="{route(a)}">{E(a["title"])}</a></h2><p>{E(a["summary"])}</p><div class="actions"><a class="text-link" href="{route(a)}">Read the illustrated essay ↗</a><a class="text-link" href="/articles/">All dispatches</a></div></div><a href="{route(a)}">{picture(a,a["hero"],a["hero_alt"])}</a></div></section>'
     home=b.OUT/'index.html'
