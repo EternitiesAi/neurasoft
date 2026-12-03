@@ -100,7 +100,8 @@ class SiteTests(unittest.TestCase):
  def test_no_inline_executable_script_or_style(self):
   for d in self.docs.values():
    for tag,a in d.tags:
-    if tag=='script':self.assertIn('src',a)
+    # a JSON-LD block (discovery.py, 12-03) is data the browser never runs, so it is the one inline script allowed
+    if tag=='script' and a.get('type')!='application/ld+json':self.assertIn('src',a)
     self.assertNotIn('style',a)
     self.assertFalse(any(k.startswith('on') for k in a))
  def test_all_article_sections_substantive(self):
