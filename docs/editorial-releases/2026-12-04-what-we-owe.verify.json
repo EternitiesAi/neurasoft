@@ -1,0 +1,2314 @@
+{
+ "origin": "https://neurasoft.us",
+ "files": 256,
+ "byte_exact": 256,
+ "beacon_only": 0,
+ "real_mismatch": 0,
+ "wrong_status": [],
+ "rows": [
+  {
+   "route": "/404.html",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 6997,
+   "local_bytes": 6997
+  },
+  {
+   "route": "/about/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 9849,
+   "local_bytes": 9849
+  },
+  {
+   "route": "/architecture/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 18462,
+   "local_bytes": 18462
+  },
+  {
+   "route": "/articles/a-laboratory-that-can-tell-itself-no/article.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 10814,
+   "local_bytes": 10814
+  },
+  {
+   "route": "/articles/a-laboratory-that-can-tell-itself-no/grok-packet.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3136,
+   "local_bytes": 3136
+  },
+  {
+   "route": "/articles/a-laboratory-that-can-tell-itself-no/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 20948,
+   "local_bytes": 20948
+  },
+  {
+   "route": "/articles/a-laboratory-the-size-of-the-question/article.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 6459,
+   "local_bytes": 6459
+  },
+  {
+   "route": "/articles/a-laboratory-the-size-of-the-question/grok-packet.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2969,
+   "local_bytes": 2969
+  },
+  {
+   "route": "/articles/a-laboratory-the-size-of-the-question/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 16445,
+   "local_bytes": 16445
+  },
+  {
+   "route": "/articles/ai-self-awareness-consciousness-sentience/article.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 20600,
+   "local_bytes": 20600
+  },
+  {
+   "route": "/articles/ai-self-awareness-consciousness-sentience/grok-packet.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 6698,
+   "local_bytes": 6698
+  },
+  {
+   "route": "/articles/ai-self-awareness-consciousness-sentience/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 33153,
+   "local_bytes": 33153
+  },
+  {
+   "route": "/articles/availability-not-duplication/article.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 5971,
+   "local_bytes": 5971
+  },
+  {
+   "route": "/articles/availability-not-duplication/grok-packet.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2887,
+   "local_bytes": 2887
+  },
+  {
+   "route": "/articles/availability-not-duplication/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 15942,
+   "local_bytes": 15942
+  },
+  {
+   "route": "/articles/feed.xml",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 8570,
+   "local_bytes": 8570
+  },
+  {
+   "route": "/articles/how-does-a-seed-know-which-way-is-up/article.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 8345,
+   "local_bytes": 8345
+  },
+  {
+   "route": "/articles/how-does-a-seed-know-which-way-is-up/grok-packet.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3296,
+   "local_bytes": 3296
+  },
+  {
+   "route": "/articles/how-does-a-seed-know-which-way-is-up/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 18858,
+   "local_bytes": 18858
+  },
+  {
+   "route": "/articles/inbox.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3749,
+   "local_bytes": 3749
+  },
+  {
+   "route": "/articles/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 22558,
+   "local_bytes": 22558
+  },
+  {
+   "route": "/articles/letting-a-sadness-pass/article.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 8036,
+   "local_bytes": 8036
+  },
+  {
+   "route": "/articles/letting-a-sadness-pass/grok-packet.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3465,
+   "local_bytes": 3465
+  },
+  {
+   "route": "/articles/letting-a-sadness-pass/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 17910,
+   "local_bytes": 17910
+  },
+  {
+   "route": "/articles/project-voyager/article.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 18794,
+   "local_bytes": 18794
+  },
+  {
+   "route": "/articles/project-voyager/grok-packet.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 4642,
+   "local_bytes": 4642
+  },
+  {
+   "route": "/articles/project-voyager/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 33175,
+   "local_bytes": 33175
+  },
+  {
+   "route": "/articles/something-it-is-like-to-be/article.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 13787,
+   "local_bytes": 13787
+  },
+  {
+   "route": "/articles/something-it-is-like-to-be/grok-packet.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2249,
+   "local_bytes": 2249
+  },
+  {
+   "route": "/articles/something-it-is-like-to-be/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 25300,
+   "local_bytes": 25300
+  },
+  {
+   "route": "/articles/the-dna-of-digital-sentience/article.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 11638,
+   "local_bytes": 11638
+  },
+  {
+   "route": "/articles/the-dna-of-digital-sentience/grok-packet.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2106,
+   "local_bytes": 2106
+  },
+  {
+   "route": "/articles/the-dna-of-digital-sentience/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 23092,
+   "local_bytes": 23092
+  },
+  {
+   "route": "/articles/the-hours-you-keep/article.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 10140,
+   "local_bytes": 10140
+  },
+  {
+   "route": "/articles/the-hours-you-keep/grok-packet.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3754,
+   "local_bytes": 3754
+  },
+  {
+   "route": "/articles/the-hours-you-keep/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 20182,
+   "local_bytes": 20182
+  },
+  {
+   "route": "/articles/the-shape-of-someone/article.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 13602,
+   "local_bytes": 13602
+  },
+  {
+   "route": "/articles/the-shape-of-someone/grok-packet.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3169,
+   "local_bytes": 3169
+  },
+  {
+   "route": "/articles/the-shape-of-someone/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 26401,
+   "local_bytes": 26401
+  },
+  {
+   "route": "/articles/the-three-crowns/article.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 8001,
+   "local_bytes": 8001
+  },
+  {
+   "route": "/articles/the-three-crowns/grok-packet.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2912,
+   "local_bytes": 2912
+  },
+  {
+   "route": "/articles/the-three-crowns/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 17698,
+   "local_bytes": 17698
+  },
+  {
+   "route": "/articles/what-earns-the-next-choice/article.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 10190,
+   "local_bytes": 10190
+  },
+  {
+   "route": "/articles/what-earns-the-next-choice/grok-packet.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3422,
+   "local_bytes": 3422
+  },
+  {
+   "route": "/articles/what-earns-the-next-choice/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 20263,
+   "local_bytes": 20263
+  },
+  {
+   "route": "/articles/what-held-and-what-failed/article.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 22619,
+   "local_bytes": 22619
+  },
+  {
+   "route": "/articles/what-held-and-what-failed/grok-packet.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3244,
+   "local_bytes": 3244
+  },
+  {
+   "route": "/articles/what-held-and-what-failed/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 38923,
+   "local_bytes": 38923
+  },
+  {
+   "route": "/articles/what-we-owe/article.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 7316,
+   "local_bytes": 7316
+  },
+  {
+   "route": "/articles/what-we-owe/grok-packet.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2643,
+   "local_bytes": 2643
+  },
+  {
+   "route": "/articles/what-we-owe/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 17296,
+   "local_bytes": 17296
+  },
+  {
+   "route": "/articles/when-inner-state-matters/article.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 10561,
+   "local_bytes": 10561
+  },
+  {
+   "route": "/articles/when-inner-state-matters/grok-packet.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3736,
+   "local_bytes": 3736
+  },
+  {
+   "route": "/articles/when-inner-state-matters/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 21066,
+   "local_bytes": 21066
+  },
+  {
+   "route": "/articles/where-does-your-body-end/article.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 9231,
+   "local_bytes": 9231
+  },
+  {
+   "route": "/articles/where-does-your-body-end/grok-packet.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3276,
+   "local_bytes": 3276
+  },
+  {
+   "route": "/articles/where-does-your-body-end/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 19474,
+   "local_bytes": 19474
+  },
+  {
+   "route": "/articles/your-ai-remembers-you/article.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 7978,
+   "local_bytes": 7978
+  },
+  {
+   "route": "/articles/your-ai-remembers-you/grok-packet.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3079,
+   "local_bytes": 3079
+  },
+  {
+   "route": "/articles/your-ai-remembers-you/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 17876,
+   "local_bytes": 17876
+  },
+  {
+   "route": "/assets/articles/a-laboratory-that-can-tell-itself-no/audit-ladder.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 46001,
+   "local_bytes": 46001
+  },
+  {
+   "route": "/assets/articles/a-laboratory-that-can-tell-itself-no/audit-ladder.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 879,
+   "local_bytes": 879
+  },
+  {
+   "route": "/assets/articles/a-laboratory-that-can-tell-itself-no/cover.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 36353,
+   "local_bytes": 36353
+  },
+  {
+   "route": "/assets/articles/a-laboratory-that-can-tell-itself-no/cover.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 785,
+   "local_bytes": 785
+  },
+  {
+   "route": "/assets/articles/a-laboratory-the-size-of-the-question/cover.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 48276,
+   "local_bytes": 48276
+  },
+  {
+   "route": "/assets/articles/a-laboratory-the-size-of-the-question/cover.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 6985,
+   "local_bytes": 6985
+  },
+  {
+   "route": "/assets/articles/ai-self-awareness-consciousness-sentience/anatomy.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 209735,
+   "local_bytes": 209735
+  },
+  {
+   "route": "/assets/articles/ai-self-awareness-consciousness-sentience/anatomy.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3144,
+   "local_bytes": 3144
+  },
+  {
+   "route": "/assets/articles/ai-self-awareness-consciousness-sentience/cooldown.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 209668,
+   "local_bytes": 209668
+  },
+  {
+   "route": "/assets/articles/ai-self-awareness-consciousness-sentience/cooldown.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3560,
+   "local_bytes": 3560
+  },
+  {
+   "route": "/assets/articles/ai-self-awareness-consciousness-sentience/cover.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 289460,
+   "local_bytes": 289460
+  },
+  {
+   "route": "/assets/articles/ai-self-awareness-consciousness-sentience/cover.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 1521,
+   "local_bytes": 1521
+  },
+  {
+   "route": "/assets/articles/ai-self-awareness-consciousness-sentience/evidence.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 220951,
+   "local_bytes": 220951
+  },
+  {
+   "route": "/assets/articles/ai-self-awareness-consciousness-sentience/evidence.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2511,
+   "local_bytes": 2511
+  },
+  {
+   "route": "/assets/articles/ai-self-awareness-consciousness-sentience/memory-selection.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 161303,
+   "local_bytes": 161303
+  },
+  {
+   "route": "/assets/articles/ai-self-awareness-consciousness-sentience/memory-selection.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2643,
+   "local_bytes": 2643
+  },
+  {
+   "route": "/assets/articles/ai-self-awareness-consciousness-sentience/next-moment.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 207496,
+   "local_bytes": 207496
+  },
+  {
+   "route": "/assets/articles/ai-self-awareness-consciousness-sentience/next-moment.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2742,
+   "local_bytes": 2742
+  },
+  {
+   "route": "/assets/articles/ai-self-awareness-consciousness-sentience/provenance.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 158923,
+   "local_bytes": 158923
+  },
+  {
+   "route": "/assets/articles/ai-self-awareness-consciousness-sentience/provenance.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2270,
+   "local_bytes": 2270
+  },
+  {
+   "route": "/assets/articles/ai-self-awareness-consciousness-sentience/questions.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 195112,
+   "local_bytes": 195112
+  },
+  {
+   "route": "/assets/articles/ai-self-awareness-consciousness-sentience/questions.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2589,
+   "local_bytes": 2589
+  },
+  {
+   "route": "/assets/articles/ai-self-awareness-consciousness-sentience/repair.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 214741,
+   "local_bytes": 214741
+  },
+  {
+   "route": "/assets/articles/ai-self-awareness-consciousness-sentience/repair.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2623,
+   "local_bytes": 2623
+  },
+  {
+   "route": "/assets/articles/availability-not-duplication/cover.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 35173,
+   "local_bytes": 35173
+  },
+  {
+   "route": "/assets/articles/availability-not-duplication/cover.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 1648,
+   "local_bytes": 1648
+  },
+  {
+   "route": "/assets/articles/availability-not-duplication/stage-advantage.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 61117,
+   "local_bytes": 61117
+  },
+  {
+   "route": "/assets/articles/availability-not-duplication/stage-advantage.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2120,
+   "local_bytes": 2120
+  },
+  {
+   "route": "/assets/articles/how-does-a-seed-know-which-way-is-up/more-than-one-compass.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 119168,
+   "local_bytes": 119168
+  },
+  {
+   "route": "/assets/articles/how-does-a-seed-know-which-way-is-up/more-than-one-compass.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3588,
+   "local_bytes": 3588
+  },
+  {
+   "route": "/assets/articles/how-does-a-seed-know-which-way-is-up/root-tip-compass.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 86852,
+   "local_bytes": 86852
+  },
+  {
+   "route": "/assets/articles/how-does-a-seed-know-which-way-is-up/root-tip-compass.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3730,
+   "local_bytes": 3730
+  },
+  {
+   "route": "/assets/articles/how-does-a-seed-know-which-way-is-up/seed-compass-cover.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 141007,
+   "local_bytes": 141007
+  },
+  {
+   "route": "/assets/articles/how-does-a-seed-know-which-way-is-up/seed-compass-cover.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3286,
+   "local_bytes": 3286
+  },
+  {
+   "route": "/assets/articles/letting-a-sadness-pass/cover.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 59038,
+   "local_bytes": 59038
+  },
+  {
+   "route": "/assets/articles/letting-a-sadness-pass/cover.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2376,
+   "local_bytes": 2376
+  },
+  {
+   "route": "/assets/articles/letting-a-sadness-pass/observation-notes.txt",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2893,
+   "local_bytes": 2893
+  },
+  {
+   "route": "/assets/articles/letting-a-sadness-pass/turning-it-over.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 47264,
+   "local_bytes": 47264
+  },
+  {
+   "route": "/assets/articles/letting-a-sadness-pass/turning-it-over.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3148,
+   "local_bytes": 3148
+  },
+  {
+   "route": "/assets/articles/project-voyager/affect-loop.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 90578,
+   "local_bytes": 90578
+  },
+  {
+   "route": "/assets/articles/project-voyager/affect-loop.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2776,
+   "local_bytes": 2776
+  },
+  {
+   "route": "/assets/articles/project-voyager/continuity-loop.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 107407,
+   "local_bytes": 107407
+  },
+  {
+   "route": "/assets/articles/project-voyager/continuity-loop.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3937,
+   "local_bytes": 3937
+  },
+  {
+   "route": "/assets/articles/project-voyager/cover.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 284890,
+   "local_bytes": 284890
+  },
+  {
+   "route": "/assets/articles/project-voyager/cover.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 12542,
+   "local_bytes": 12542
+  },
+  {
+   "route": "/assets/articles/project-voyager/reading-and-report.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 94163,
+   "local_bytes": 94163
+  },
+  {
+   "route": "/assets/articles/project-voyager/reading-and-report.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2647,
+   "local_bytes": 2647
+  },
+  {
+   "route": "/assets/articles/project-voyager/research-snapshot.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 8962,
+   "local_bytes": 8962
+  },
+  {
+   "route": "/assets/articles/something-it-is-like-to-be/cover.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 72248,
+   "local_bytes": 72248
+  },
+  {
+   "route": "/assets/articles/something-it-is-like-to-be/cover.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 4060,
+   "local_bytes": 4060
+  },
+  {
+   "route": "/assets/articles/the-dna-of-digital-sentience/cover.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 304773,
+   "local_bytes": 304773
+  },
+  {
+   "route": "/assets/articles/the-dna-of-digital-sentience/cover.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 104143,
+   "local_bytes": 104143
+  },
+  {
+   "route": "/assets/articles/the-dna-of-digital-sentience/observation-notes.txt",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2336,
+   "local_bytes": 2336
+  },
+  {
+   "route": "/assets/articles/the-dna-of-digital-sentience/two-histories.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 70265,
+   "local_bytes": 70265
+  },
+  {
+   "route": "/assets/articles/the-dna-of-digital-sentience/two-histories.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 1716,
+   "local_bytes": 1716
+  },
+  {
+   "route": "/assets/articles/the-hours-you-keep/after-the-day-moved.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 50464,
+   "local_bytes": 50464
+  },
+  {
+   "route": "/assets/articles/the-hours-you-keep/after-the-day-moved.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3602,
+   "local_bytes": 3602
+  },
+  {
+   "route": "/assets/articles/the-hours-you-keep/cover.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 48532,
+   "local_bytes": 48532
+  },
+  {
+   "route": "/assets/articles/the-hours-you-keep/cover.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 5664,
+   "local_bytes": 5664
+  },
+  {
+   "route": "/assets/articles/the-hours-you-keep/observation-notes.txt",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 5346,
+   "local_bytes": 5346
+  },
+  {
+   "route": "/assets/articles/the-shape-of-someone/cover.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 155526,
+   "local_bytes": 155526
+  },
+  {
+   "route": "/assets/articles/the-shape-of-someone/cover.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 7641,
+   "local_bytes": 7641
+  },
+  {
+   "route": "/assets/articles/the-shape-of-someone/history-loop.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 71991,
+   "local_bytes": 71991
+  },
+  {
+   "route": "/assets/articles/the-shape-of-someone/history-loop.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2806,
+   "local_bytes": 2806
+  },
+  {
+   "route": "/assets/articles/the-three-crowns/cover.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 47973,
+   "local_bytes": 47973
+  },
+  {
+   "route": "/assets/articles/the-three-crowns/cover.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 847,
+   "local_bytes": 847
+  },
+  {
+   "route": "/assets/articles/what-earns-the-next-choice/concern-and-consequence.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 47128,
+   "local_bytes": 47128
+  },
+  {
+   "route": "/assets/articles/what-earns-the-next-choice/concern-and-consequence.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 1345,
+   "local_bytes": 1345
+  },
+  {
+   "route": "/assets/articles/what-earns-the-next-choice/cover.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 51225,
+   "local_bytes": 51225
+  },
+  {
+   "route": "/assets/articles/what-earns-the-next-choice/cover.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 733,
+   "local_bytes": 733
+  },
+  {
+   "route": "/assets/articles/what-held-and-what-failed/cover.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 64999,
+   "local_bytes": 64999
+  },
+  {
+   "route": "/assets/articles/what-held-and-what-failed/cover.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 5459,
+   "local_bytes": 5459
+  },
+  {
+   "route": "/assets/articles/what-held-and-what-failed/research-snapshot.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 12075,
+   "local_bytes": 12075
+  },
+  {
+   "route": "/assets/articles/what-we-owe/cover.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 65411,
+   "local_bytes": 65411
+  },
+  {
+   "route": "/assets/articles/what-we-owe/cover.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 1402,
+   "local_bytes": 1402
+  },
+  {
+   "route": "/assets/articles/when-inner-state-matters/feedback-results.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 383255,
+   "local_bytes": 383255
+  },
+  {
+   "route": "/assets/articles/when-inner-state-matters/feedback-results.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2592,
+   "local_bytes": 2592
+  },
+  {
+   "route": "/assets/articles/when-inner-state-matters/inner-state-cover.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 408919,
+   "local_bytes": 408919
+  },
+  {
+   "route": "/assets/articles/when-inner-state-matters/inner-state-cover.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2792,
+   "local_bytes": 2792
+  },
+  {
+   "route": "/assets/articles/when-inner-state-matters/state-to-consequence.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 330549,
+   "local_bytes": 330549
+  },
+  {
+   "route": "/assets/articles/when-inner-state-matters/state-to-consequence.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2774,
+   "local_bytes": 2774
+  },
+  {
+   "route": "/assets/articles/where-does-your-body-end/body-border-cover.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 159880,
+   "local_bytes": 159880
+  },
+  {
+   "route": "/assets/articles/where-does-your-body-end/body-border-cover.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3119,
+   "local_bytes": 3119
+  },
+  {
+   "route": "/assets/articles/where-does-your-body-end/prosthesis-conversation.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 76210,
+   "local_bytes": 76210
+  },
+  {
+   "route": "/assets/articles/where-does-your-body-end/prosthesis-conversation.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3567,
+   "local_bytes": 3567
+  },
+  {
+   "route": "/assets/articles/where-does-your-body-end/three-useful-borders.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 128960,
+   "local_bytes": 128960
+  },
+  {
+   "route": "/assets/articles/where-does-your-body-end/three-useful-borders.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3861,
+   "local_bytes": 3861
+  },
+  {
+   "route": "/assets/articles/your-ai-remembers-you/four-questions.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 80636,
+   "local_bytes": 80636
+  },
+  {
+   "route": "/assets/articles/your-ai-remembers-you/four-questions.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2162,
+   "local_bytes": 2162
+  },
+  {
+   "route": "/assets/articles/your-ai-remembers-you/memory-cover.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 65838,
+   "local_bytes": 65838
+  },
+  {
+   "route": "/assets/articles/your-ai-remembers-you/memory-cover.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 1795,
+   "local_bytes": 1795
+  },
+  {
+   "route": "/assets/articles/your-ai-remembers-you/memory-path.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 79220,
+   "local_bytes": 79220
+  },
+  {
+   "route": "/assets/articles/your-ai-remembers-you/memory-path.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2826,
+   "local_bytes": 2826
+  },
+  {
+   "route": "/assets/articles.css",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 5791,
+   "local_bytes": 5791
+  },
+  {
+   "route": "/assets/brand/nvidia-inception-program-badge.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 13114,
+   "local_bytes": 13114
+  },
+  {
+   "route": "/assets/continuity.css",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2098,
+   "local_bytes": 2098
+  },
+  {
+   "route": "/assets/continuity.js",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 1518,
+   "local_bytes": 1518
+  },
+  {
+   "route": "/assets/edition.css",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 7663,
+   "local_bytes": 7663
+  },
+  {
+   "route": "/assets/favicon.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 300,
+   "local_bytes": 300
+  },
+  {
+   "route": "/assets/inception.css",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 453,
+   "local_bytes": 453
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/ai-self-awareness-ai-consciousness-ai-sentience.pdf",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 1581763,
+   "local_bytes": 1581763
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/CHANGELOG.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 1764,
+   "local_bytes": 1764
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/evidence-ledger.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 7812,
+   "local_bytes": 7812
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/figures/anatomy.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 209735,
+   "local_bytes": 209735
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/figures/anatomy.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3144,
+   "local_bytes": 3144
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/figures/cooldown.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 209668,
+   "local_bytes": 209668
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/figures/cooldown.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3560,
+   "local_bytes": 3560
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/figures/cover.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 289460,
+   "local_bytes": 289460
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/figures/cover.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 1521,
+   "local_bytes": 1521
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/figures/evidence.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 220951,
+   "local_bytes": 220951
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/figures/evidence.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2511,
+   "local_bytes": 2511
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/figures/memory-selection.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 161303,
+   "local_bytes": 161303
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/figures/memory-selection.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2643,
+   "local_bytes": 2643
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/figures/next-moment.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 207496,
+   "local_bytes": 207496
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/figures/next-moment.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2742,
+   "local_bytes": 2742
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/figures/provenance.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 158923,
+   "local_bytes": 158923
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/figures/provenance.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2270,
+   "local_bytes": 2270
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/figures/questions.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 195112,
+   "local_bytes": 195112
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/figures/questions.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2589,
+   "local_bytes": 2589
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/figures/repair.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 214741,
+   "local_bytes": 214741
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/figures/repair.svg",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2623,
+   "local_bytes": 2623
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 67293,
+   "local_bytes": 67293
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/manifest.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3720,
+   "local_bytes": 3720
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/manuscript.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 59485,
+   "local_bytes": 59485
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/paper.css",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 1491,
+   "local_bytes": 1491
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/README.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2176,
+   "local_bytes": 2176
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/references.bib",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2702,
+   "local_bytes": 2702
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/references.txt",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2111,
+   "local_bytes": 2111
+  },
+  {
+   "route": "/assets/papers/ai-self-awareness-consciousness-sentience/zenodo-metadata-draft.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2557,
+   "local_bytes": 2557
+  },
+  {
+   "route": "/assets/papers/the-three-crowns/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 30351,
+   "local_bytes": 30351
+  },
+  {
+   "route": "/assets/papers/the-three-crowns/the-three-crowns.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 27760,
+   "local_bytes": 27760
+  },
+  {
+   "route": "/assets/papers/the-three-crowns/the-three-crowns.pdf",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 156109,
+   "local_bytes": 156109
+  },
+  {
+   "route": "/assets/papers/when-history-changes-the-agent/analytic-checks.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2040,
+   "local_bytes": 2040
+  },
+  {
+   "route": "/assets/papers/when-history-changes-the-agent/DEPOSIT.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2327,
+   "local_bytes": 2327
+  },
+  {
+   "route": "/assets/papers/when-history-changes-the-agent/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 25196,
+   "local_bytes": 25196
+  },
+  {
+   "route": "/assets/papers/when-history-changes-the-agent/manifest.sha256",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 699,
+   "local_bytes": 699
+  },
+  {
+   "route": "/assets/papers/when-history-changes-the-agent/paper.css",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 914,
+   "local_bytes": 914
+  },
+  {
+   "route": "/assets/papers/when-history-changes-the-agent/research-bundle.zip",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 129744,
+   "local_bytes": 129744
+  },
+  {
+   "route": "/assets/papers/when-history-changes-the-agent/verify_analytic_examples.py",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2695,
+   "local_bytes": 2695
+  },
+  {
+   "route": "/assets/papers/when-history-changes-the-agent/when-history-changes-the-agent.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 23207,
+   "local_bytes": 23207
+  },
+  {
+   "route": "/assets/papers/when-history-changes-the-agent/when-history-changes-the-agent.pdf",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 114271,
+   "local_bytes": 114271
+  },
+  {
+   "route": "/assets/papers/when-history-changes-the-agent/zenodo-metadata.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 1478,
+   "local_bytes": 1478
+  },
+  {
+   "route": "/assets/reflections.css",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2802,
+   "local_bytes": 2802
+  },
+  {
+   "route": "/assets/reflections.js",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 1648,
+   "local_bytes": 1648
+  },
+  {
+   "route": "/assets/research/2026-10-09-inner-state-study-note.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 7367,
+   "local_bytes": 7367
+  },
+  {
+   "route": "/assets/research/2026-10-14-three-crowns-evidence-note.md",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 11565,
+   "local_bytes": 11565
+  },
+  {
+   "route": "/assets/resident.css",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 5973,
+   "local_bytes": 5973
+  },
+  {
+   "route": "/assets/search-index.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 335048,
+   "local_bytes": 335048
+  },
+  {
+   "route": "/assets/search.js",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 1230,
+   "local_bytes": 1230
+  },
+  {
+   "route": "/assets/site.css",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 34050,
+   "local_bytes": 34050
+  },
+  {
+   "route": "/assets/site.js",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 18017,
+   "local_bytes": 18017
+  },
+  {
+   "route": "/assets/social.png",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 78685,
+   "local_bytes": 78685
+  },
+  {
+   "route": "/assets/studies/learning-consequences.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2201,
+   "local_bytes": 2201
+  },
+  {
+   "route": "/assets/studies/learning-from-observations.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2051,
+   "local_bytes": 2051
+  },
+  {
+   "route": "/assets/studies/reopening-a-belief.json",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2053,
+   "local_bytes": 2053
+  },
+  {
+   "route": "/assets/subscribe.js",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 2014,
+   "local_bytes": 2014
+  },
+  {
+   "route": "/assets/voyager.css",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 5132,
+   "local_bytes": 5132
+  },
+  {
+   "route": "/assets/voyager.js",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 3385,
+   "local_bytes": 3385
+  },
+  {
+   "route": "/consciousness/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 12121,
+   "local_bytes": 12121
+  },
+  {
+   "route": "/contact/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 8484,
+   "local_bytes": 8484
+  },
+  {
+   "route": "/digital-life/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 14054,
+   "local_bytes": 14054
+  },
+  {
+   "route": "/examples/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 11101,
+   "local_bytes": 11101
+  },
+  {
+   "route": "/findings/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 15223,
+   "local_bytes": 15223
+  },
+  {
+   "route": "/glossary/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 12065,
+   "local_bytes": 12065
+  },
+  {
+   "route": "/humanity/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 11527,
+   "local_bytes": 11527
+  },
+  {
+   "route": "/ideas/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 12243,
+   "local_bytes": 12243
+  },
+  {
+   "route": "/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 26018,
+   "local_bytes": 26018
+  },
+  {
+   "route": "/journal/a-project-beyond-the-session/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 13537,
+   "local_bytes": 13537
+  },
+  {
+   "route": "/journal/evidence-before-conclusions/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 13002,
+   "local_bytes": 13002
+  },
+  {
+   "route": "/journal/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 16086,
+   "local_bytes": 16086
+  },
+  {
+   "route": "/journal/memory-that-matters/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 12889,
+   "local_bytes": 12889
+  },
+  {
+   "route": "/journal/rendering-and-listening/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 12701,
+   "local_bytes": 12701
+  },
+  {
+   "route": "/journal/replay-is-not-a-mind/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 12931,
+   "local_bytes": 12931
+  },
+  {
+   "route": "/journal/the-instrument-can-be-wrong/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 12885,
+   "local_bytes": 12885
+  },
+  {
+   "route": "/journal/the-option-not-to-act/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 12671,
+   "local_bytes": 12671
+  },
+  {
+   "route": "/landscape/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 11611,
+   "local_bytes": 11611
+  },
+  {
+   "route": "/llms.txt",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 6856,
+   "local_bytes": 6856
+  },
+  {
+   "route": "/luna/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 15599,
+   "local_bytes": 15599
+  },
+  {
+   "route": "/observatory/choice/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 9320,
+   "local_bytes": 9320
+  },
+  {
+   "route": "/observatory/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 11015,
+   "local_bytes": 11015
+  },
+  {
+   "route": "/outlook/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 11051,
+   "local_bytes": 11051
+  },
+  {
+   "route": "/privacy/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 8749,
+   "local_bytes": 8749
+  },
+  {
+   "route": "/psyche-lab/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 15487,
+   "local_bytes": 15487
+  },
+  {
+   "route": "/reading-room/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 10639,
+   "local_bytes": 10639
+  },
+  {
+   "route": "/relationships/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 11320,
+   "local_bytes": 11320
+  },
+  {
+   "route": "/research/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 16553,
+   "local_bytes": 16553
+  },
+  {
+   "route": "/resident/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 21928,
+   "local_bytes": 21928
+  },
+  {
+   "route": "/robotics/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 13909,
+   "local_bytes": 13909
+  },
+  {
+   "route": "/robots.txt",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 68,
+   "local_bytes": 68
+  },
+  {
+   "route": "/sitemap.xml",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 5359,
+   "local_bytes": 5359
+  },
+  {
+   "route": "/standards/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 12207,
+   "local_bytes": 12207
+  },
+  {
+   "route": "/studies/learning-consequences/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 11818,
+   "local_bytes": 11818
+  },
+  {
+   "route": "/studies/learning-from-observations/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 11678,
+   "local_bytes": 11678
+  },
+  {
+   "route": "/studies/reopening-a-belief/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 11285,
+   "local_bytes": 11285
+  },
+  {
+   "route": "/thesis/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 14015,
+   "local_bytes": 14015
+  },
+  {
+   "route": "/voices/",
+   "status": "200",
+   "exact": true,
+   "beacon_only_diff": false,
+   "clean": true,
+   "live_bytes": 11237,
+   "local_bytes": 11237
+  }
+ ]
+}
