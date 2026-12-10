@@ -1,0 +1,24 @@
+/* The film (12-10): a band on the homepage, under the hero, and the /film/ page. The page keeps the site's ivory and sage;
+   the night green belongs to the film itself. */
+.film-player{margin:0}
+.film-player video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#102823;border:1px solid var(--line);border-radius:6px}
+.film-player figcaption{margin-top:12px;font:12px/1.6 var(--mono);letter-spacing:.04em;color:var(--muted)}
+.film-player figcaption a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.film-feature{border-top:1px solid var(--line);padding-block:clamp(48px,6vw,88px)}
+.film-feature .film-grid{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(28px,4.5vw,72px);align-items:center}
+.film-feature h2{font:400 clamp(40px,4.4vw,64px)/1.05 var(--serif);letter-spacing:-.045em;margin:0 0 26px}
+.film-feature h2 em{display:block;color:var(--green);font-style:italic;font-weight:400}
+.film-feature .film-copy p:not(.eyebrow){color:var(--muted);font-size:1.05rem;line-height:1.75;max-width:34rem}
+.film-feature .actions{margin-top:28px}
+.film-stage{padding-block:clamp(28px,4vw,56px) 8px}
+.film-stage .film-player{max-width:1180px}
+.film-transcript .film-quote{margin:28px 0;padding:4px 0 4px 22px;border-left:2px solid var(--green)}
+.film-transcript .film-quote p{font-family:var(--serif);font-style:italic;font-size:1.15rem;line-height:1.65;margin:0}
+.film-transcript .film-quote .film-attr{font-style:normal;font-family:var(--sans);font-size:.95rem;margin-top:10px}
+.film-note{font:12px/1.6 var(--mono);letter-spacing:.04em;color:var(--muted)}
+.film-transcript .film-quote .film-note{font:12px/1.6 var(--mono);font-style:normal;margin-top:6px}
+@media(max-width:820px){
+.film-feature .film-grid{grid-template-columns:1fr;gap:30px}
+.film-feature h2{font-size:42px}
+}
+@media print{.film-player video{display:none}}

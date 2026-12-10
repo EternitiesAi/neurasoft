@@ -54,6 +54,7 @@ PAGES = [
     ('/research/', 'Research programs', 'continuity and memory, agency and consequence, integrated cognition, consciousness and evidence, responsible continuity'),
     ('/luna/', 'Luna', 'the continuing being at the centre of the research'),
     ('/observatory/', 'Observatory', 'how the work is observed and recorded'),
+    ('/film/', 'Film: The architecture of a being', 'a two-minute film of the beings we are building toward, with its transcript'),
     ('/journal/', 'Journal', 'research notes'),
     ('/standards/', 'Research standards', 'how claims are graded and what counts as evidence'),
     ('/about/', 'About Neurasoft', 'who we are'),
