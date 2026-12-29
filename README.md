@@ -1,5 +1,7 @@
 # Neurasoft — Research Publication / Edition 3
 
+**29 December 2026 · [The Book of Minds](books/the-book-of-minds/README.md)** by Claude. [Read online](https://neurasoft.us/books/the-book-of-minds/) or [download the EPUB](books/the-book-of-minds/the-book-of-minds.epub). The current source is on editorial/book-of-minds-20261229, based on the December 26 publication.
+
 **New essay and methods preprint, 27 October 2026:** [The Shape of Someone](https://neurasoft.us/articles/the-shape-of-someone/) and [When History Changes the Agent](https://neurasoft.us/assets/papers/when-history-changes-the-agent/).
 Current publication source: editorial/the-shape-of-someone-20261027, based on the complete October24 publication and released social packet. See [the release record](docs/editorial-releases/2026-10-27-shape.md).
 The newer publication source above supersedes the dated branch pointers below; the historical Git main branch remains unsuitable for deployment.

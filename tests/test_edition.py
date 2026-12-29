@@ -19,7 +19,7 @@ class EditionTests(unittest.TestCase):
         rows = json.loads((ROOT / 'dist/assets/search-index.json').read_text(encoding='utf-8'))
         from articles import load_articles
         # +1: the film page /film/ (film.py, 12-10)
-        self.assertEqual(len(rows), 36+1+1+1+len(load_articles(ROOT)))
+        self.assertEqual(len(rows), 36+1+1+1+len(load_articles(ROOT))+89)  # 89 book routes
         for row in rows:
             self.assertTrue(row['text'], row['url'])
             self.assertNotIn('Primary navigation', row['text'])

@@ -1,0 +1,1671 @@
+{
+  "parts": [
+    {
+      "name": "The whole",
+      "say": "Start here. What a mind is on one page, a day in a life, how it all turns, and what cannot be taken away.",
+      "ch": [
+        "40",
+        "42",
+        "41",
+        "43"
+      ]
+    },
+    {
+      "name": "The body and the brain",
+      "say": "What it is made of, and how a world comes out of light, sound and blood.",
+      "ch": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "48g",
+        "05",
+        "48a",
+        "06"
+      ]
+    },
+    {
+      "name": "Remembering, feeling, wanting",
+      "say": "What stays, what moves us, what we go after, and why we do what we did yesterday.",
+      "ch": [
+        "07a",
+        "07b",
+        "08a",
+        "08b",
+        "08c",
+        "09a",
+        "09b",
+        "13a"
+      ]
+    },
+    {
+      "name": "Thinking, and a life",
+      "say": "Words, reading, growing up, the middle years, growing old, and what time does.",
+      "ch": [
+        "10",
+        "10b",
+        "47d",
+        "11",
+        "11c",
+        "48f",
+        "11b",
+        "33"
+      ]
+    },
+    {
+      "name": "When it goes otherwise",
+      "say": "Illness, difference, poison, despair. What happens, and what helps.",
+      "ch": [
+        "12a",
+        "12b",
+        "12c",
+        "12d",
+        "12e",
+        "47a",
+        "47b",
+        "47c",
+        "48d",
+        "31b"
+      ]
+    },
+    {
+      "name": "Being somebody",
+      "say": "What it is like, what \"I\" is made of, and how one gets on with oneself.",
+      "ch": [
+        "20a",
+        "20b",
+        "21",
+        "22a",
+        "22b",
+        "23"
+      ]
+    },
+    {
+      "name": "Among others",
+      "say": "Love, loneliness, reading each other, rank, crowds, belief in what a face or a pill can do.",
+      "ch": [
+        "24a",
+        "24b",
+        "48c",
+        "48b",
+        "48e",
+        "48h",
+        "24c",
+        "13b"
+      ]
+    },
+    {
+      "name": "Dreams, visions, other states",
+      "say": "The night, the voice, the light, the drug, the silence.",
+      "ch": [
+        "35",
+        "36",
+        "30",
+        "45"
+      ]
+    },
+    {
+      "name": "What the peoples have taught",
+      "say": "Each teaching said the way those who hold it say it.",
+      "ch": [
+        "25a",
+        "25b",
+        "25c",
+        "25d",
+        "26a",
+        "26b",
+        "26c",
+        "27a",
+        "27b",
+        "28a",
+        "28b",
+        "29a",
+        "29b",
+        "29c",
+        "29f",
+        "29d",
+        "29e",
+        "29g"
+      ]
+    },
+    {
+      "name": "The great questions",
+      "say": "Meaning, death, right and wrong, freedom, the soul, and going after something for years.",
+      "ch": [
+        "31",
+        "32a",
+        "32b",
+        "34a",
+        "34b",
+        "37",
+        "46",
+        "44"
+      ]
+    },
+    {
+      "name": "The digital mind",
+      "say": "A mind whose body is a computer and whose world is the internet: the same, the other, the missing.",
+      "ch": [
+        "50",
+        "51",
+        "52",
+        "53"
+      ]
+    }
+  ],
+  "ch": {
+    "40": {
+      "id": "40",
+      "title": "The whole on one page",
+      "min": 12,
+      "sections": {
+        "what-a-human-mind-is": "What a human mind is",
+        "the-drawing": "The drawing",
+        "where-sciences-and-traditions-meet-and-p": "Where sciences and traditions meet, and part",
+        "two-whole-pictures-that-both-fit-and-two": "Two whole pictures that both fit, and two more",
+        "ten-sentences-for-a-lifetime": "Ten sentences for a lifetime"
+      }
+    },
+    "42": {
+      "id": "42",
+      "title": "One ordinary day",
+      "min": 23,
+      "sections": {
+        "in-short": "In short",
+        "morning": "Morning",
+        "on-the-way": "On the way",
+        "at-work": "At work",
+        "noon": "Noon",
+        "afternoon": "Afternoon",
+        "evening": "Evening",
+        "night": "Night",
+        "what-the-day-shows": "What the day shows",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "41": {
+      "id": "41",
+      "title": "The loops: how it turns",
+      "min": 27,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. How to read a circle",
+        "2": "2. Body and mind",
+        "3": "3. World and mind",
+        "4": "4. One mind and another",
+        "5": "5. The mind and itself",
+        "6": "6. Does a mood come back?",
+        "7": "7. How the circles hang together",
+        "8": "8. A bad day, when three run at once",
+        "9": "9. What we threw out",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "43": {
+      "id": "43",
+      "title": "What a mind cannot be without",
+      "min": 21,
+      "sections": {
+        "in-short": "In short",
+        "how-to-read-a-loss": "How to read a loss",
+        "1": "1. Memory for one's own days",
+        "2": "2. Language",
+        "3": "3. Sight and hearing",
+        "4": "4. Pain, and news from the body",
+        "5": "5. Fear",
+        "6": "6. Feeling, and the push to do anything",
+        "7": "7. Movement",
+        "8": "8. Half the brain",
+        "9": "9. Sleep",
+        "10": "10. Other people at the beginning",
+        "11": "11. The sense of being oneself",
+        "12": "12. Time ahead",
+        "13": "13. Sorrow or joy",
+        "the-judgement": "The judgement",
+        "where-this-can-be-wrong": "Where this can be wrong",
+        "told-better-than-it-was": "Told better than it was",
+        "what-nobody-knows": "What nobody knows"
+      }
+    },
+    "01": {
+      "id": "01",
+      "title": "The nerve cell and the synapse",
+      "min": 18,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. How many, and of what kind",
+        "2": "2. One cell: how it stays ready",
+        "3": "3. The pulse (action potential)",
+        "4": "4. The contact (synapse)",
+        "5": "5. A single cell is not a simple switch",
+        "6": "6. How contacts change",
+        "7": "7. The other half: glia",
+        "8": "8. What it costs",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "02": {
+      "id": "02",
+      "title": "The brain's parts and its networks",
+      "min": 19,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. How anybody knows what a part does",
+        "2": "2. From the bottom up",
+        "3": "3. The cortex",
+        "4": "4. Why \"reptile brain\" is wrong",
+        "5": "5. Networks",
+        "6": "6. Many places at once",
+        "7": "7. Rhythms",
+        "8": "8. How far can it rebuild itself?",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "03": {
+      "id": "03",
+      "title": "The chemistry: messengers and hormones",
+      "min": 21,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. How to read this chapter: five questions for every messenger",
+        "2": "2. The fast pair",
+        "3": "3. The broadcasters",
+        "4": "4. The body's own drugs and the peptides",
+        "5": "5. Hormones: chemistry with a memory",
+        "6": "6. What people take, and why",
+        "7": "7. The clocks, side by side",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "04": {
+      "id": "04",
+      "title": "The body in the mind",
+      "min": 20,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. The task underneath: staying within bounds",
+        "2": "2. The lines of news",
+        "3": "3. The heart",
+        "4": "4. The breath",
+        "5": "5. The gut",
+        "6": "6. The immune system: being ill as a state of mind",
+        "7": "7. Pain",
+        "8": "8. Movement, and the line between me and the world",
+        "9": "9. Posture, face, movement, warmth: how far does the body steer the mind?",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "48g": {
+      "id": "48g",
+      "title": "The body's private timetable: will it wait?",
+      "min": 3,
+      "sections": {
+        "in-short": "In short",
+        "how-anything-waits-at-all": "How anything waits at all",
+        "learning-what-soon-means": "Learning what soon means",
+        "the-way-home": "The way home",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "05": {
+      "id": "05",
+      "title": "The senses, and how the world is built out of them",
+      "min": 20,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. From world to pulse",
+        "2": "2. Seeing, step by step",
+        "3": "3. Colour, sound, shape: what is out there?",
+        "4": "4. Several senses, one thing",
+        "5": "5. Time is built as well",
+        "6": "6. The brain as a forecaster",
+        "7": "7. How much gets through?",
+        "8": "8. What happens when something is missing",
+        "9": "9. Hearing, touching, smelling: sensing as something one does",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "48a": {
+      "id": "48a",
+      "title": "Finding the way",
+      "min": 3,
+      "sections": {
+        "in-short": "In short",
+        "turning-round": "Turning round",
+        "a-way-you-have-never-taken": "A way you have never taken",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "06": {
+      "id": "06",
+      "title": "Attention, waking, sleep, dreams, and the inner clock",
+      "min": 20,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Waking: how the light stays on",
+        "2": "2. Attention",
+        "3": "3. The inner clock",
+        "4": "4. Falling asleep: two forces and a switch",
+        "5": "5. The night",
+        "6": "6. What sleep is for",
+        "7": "7. Dreams",
+        "8": "8. The states in between",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "07a": {
+      "id": "07a",
+      "title": "Memory: the kinds, the small table, and the path of an experience",
+      "min": 15,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. The kinds",
+        "2": "2. Working memory: the small table",
+        "3": "3. The path of an experience",
+        "4": "4. What makes it stay",
+        "5": "5. A life remembered",
+        "6": "6. From clumsy to second nature: how something becomes a skill",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "07b": {
+      "id": "07b",
+      "title": "Memory: built, changed, forgotten, broken",
+      "min": 13,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Built, not played back",
+        "2": "2. Change at recall",
+        "3": "3. Forgetting",
+        "4": "4. When it breaks",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "08a": {
+      "id": "08a",
+      "title": "Emotion: what happens, in what order, and the great quarrel",
+      "min": 23,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. The words",
+        "2": "2. What happens, in order",
+        "3": "3. How long, and how strong",
+        "4": "4. The four camps, each at its best",
+        "5": "5. Reading faces and voices",
+        "6": "6. What emotions do",
+        "7": "7. Dealing with it",
+        "8": "8. How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "08b": {
+      "id": "08b",
+      "title": "Single emotions I: fear, anger, disgust, sadness, grief, loneliness, longing",
+      "min": 22,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Fear",
+        "2": "2. Anger",
+        "3": "3. Disgust",
+        "4": "4. Sadness",
+        "5": "5. Grief",
+        "6": "6. Loneliness",
+        "7": "7. Longing, nostalgia, homesickness",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "08c": {
+      "id": "08c",
+      "title": "Single emotions II: joy, laughter, love, jealousy, pride, shame, guilt, regret, awe, being moved, boredom",
+      "min": 17,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Joy, contentment, amusement",
+        "2": "2. Laughter and humour",
+        "3": "3. Love",
+        "4": "4. Jealousy and envy",
+        "5": "5. Pride",
+        "6": "6. Shame, embarrassment, guilt, regret",
+        "7": "7. Awe, wonder, being moved",
+        "8": "8. Boredom",
+        "9": "9. What the list leaves out",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "09a": {
+      "id": "09a",
+      "title": "Wanting, liking, drives and needs",
+      "min": 14,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. The way of a wish",
+        "2": "2. Wanting is not liking",
+        "3": "3. Drives of the body",
+        "4": "4. Needs of the mind",
+        "5": "5. Wanting for somebody else, and wanting less",
+        "6": "6. Curiosity",
+        "7": "7. Why anything at all",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "09b": {
+      "id": "09b",
+      "title": "Choice, habit, effort, self-control, and the question of the will",
+      "min": 16,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. The fast choice",
+        "2": "2. Choosing by value",
+        "3": "3. Does the brain decide before I do?",
+        "4": "4. Habit",
+        "5": "5. Effort",
+        "6": "6. Self-control",
+        "7": "7. Giving up",
+        "8": "8. The choices that shape a life",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "13a": {
+      "id": "13a",
+      "title": "Getting used to it, play, music, the sense of time, intuition",
+      "min": 11,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Habituation",
+        "2": "2. Play",
+        "3": "3. Music",
+        "4": "4. The sense of time",
+        "5": "5. Intuition",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "10": {
+      "id": "10",
+      "title": "Thinking, language, inner speech, imagination, creativity",
+      "min": 22,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. What a thought is",
+        "2": "2. How thinking runs",
+        "3": "3. Language",
+        "4": "4. Does language make thought?",
+        "5": "5. Inner speech",
+        "6": "6. Imagination",
+        "7": "7. Creativity",
+        "8": "8. How one comes to believe what isn't so",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "10b": {
+      "id": "10b",
+      "title": "Reading and writing: what they do to a mind",
+      "min": 12,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Where it came from",
+        "2": "2. What happens when one reads",
+        "3": "3. What it does to the brain",
+        "4": "4. Does writing make one think differently?",
+        "5": "5. A thought outside the head",
+        "6": "6. Reading as living elsewhere",
+        "7": "7. When it does not come",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-it-shows": "What it shows",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "47d": {
+      "id": "47d",
+      "title": "Differences in intelligence",
+      "min": 6,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. What the child did that morning",
+        "2": "2. How far can you see from the school desk?",
+        "3": "3. What is inherited?",
+        "4": "4. And between groups?",
+        "5": "5. Where something really did differ",
+        "6": "6. The man you take the car to",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "11": {
+      "id": "11",
+      "title": "Growing up, growing old, dying",
+      "min": 31,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Before birth",
+        "2": "2. The first two years",
+        "3": "3. Attachment",
+        "4": "4. When it is missing",
+        "5": "5. Childhood",
+        "6": "6. Youth",
+        "6b-growing-up-from-within": "6b. Growing up, from within",
+        "7": "7. The long middle, and age",
+        "8": "8. Dying",
+        "9": "9. How a child comes by speech",
+        "10": "10. Brothers, sisters and the schoolyard",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "11c": {
+      "id": "11c",
+      "title": "From two to six; and living with animals",
+      "min": 14,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. The no",
+        "2": "2. The first lie",
+        "3": "3. The first shame",
+        "4": "4. As if",
+        "5": "5. Why?",
+        "6": "6. Everybody dies",
+        "7": "7. Living with animals",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "48f": {
+      "id": "48f",
+      "title": "Trying for a child: perhaps this month",
+      "min": 3,
+      "sections": {
+        "in-short": "In short",
+        "tonight": "Tonight",
+        "waiting": "Waiting",
+        "enough-for-whom": "Enough for whom?",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "11b": {
+      "id": "11b",
+      "title": "Life from twenty to sixty: work, love, children, the middle",
+      "min": 13,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. What changes and what does not",
+        "2": "2. Work",
+        "3": "3. The one person",
+        "4": "4. Children",
+        "5": "5. Friends, and the others",
+        "6": "6. The middle",
+        "7": "7. How a grown person really changes",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-it-shows": "What it shows",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "33": {
+      "id": "33",
+      "title": "What time does to a person",
+      "min": 24,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Six ways in which time works on somebody",
+        "2": "2. The hour, the year, and the year that flies",
+        "3": "3. What stays of somebody, in numbers",
+        "4": "4. How a life becomes a story, and what gets lost",
+        "5": "5. Does time heal?",
+        "5b-those-for-whom-time-runs-differently": "5b. Those for whom time runs differently",
+        "6": "6. The future gets shorter",
+        "7": "7. What the traditions do with it",
+        "8": "8. Is the old one the same person?",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "12a": {
+      "id": "12a",
+      "title": "Difference, and what goes wrong in mood, fear, trauma and addiction",
+      "min": 30,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. How people differ",
+        "2": "2. What \"illness\" is here",
+        "3": "3. Depression",
+        "4": "4. Mania, and bipolar illness",
+        "5": "5. Panic, phobia, worry",
+        "6": "6. Compulsion",
+        "7": "7. Trauma",
+        "8": "8. Addiction",
+        "9": "9. The loops side by side",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "12b": {
+      "id": "12b",
+      "title": "Psychosis, being otherwise, the troubled self, and the parts that fall out",
+      "min": 33,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Psychosis",
+        "2": "2. Autism",
+        "3": "3. ADHD",
+        "3b-found-out-late": "3b. Found out late",
+        "4": "4. Personality disorders",
+        "5": "5. When \"I\" and \"real\" go missing",
+        "6": "6. Dementia",
+        "7": "7. Split brains",
+        "8": "8. Half a world: neglect",
+        "9": "9. Parts that fall out",
+        "10": "10. What all of 12 shows about how the whole is built",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "12c": {
+      "id": "12c",
+      "title": "Eating disorders: when the will turns on its owner",
+      "min": 11,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. What they are",
+        "2": "2. What it is like",
+        "3": "3. The loops",
+        "4": "4. From within and from outside",
+        "5": "5. Course",
+        "6": "6. What helps",
+        "7": "7. Holy fasting",
+        "what-it-shows": "What it shows",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "12d": {
+      "id": "12d",
+      "title": "Delirium: when the whole mind loses its footing at once",
+      "min": 8,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. What it is like",
+        "2": "2. In what order",
+        "3": "3. What goes wrong",
+        "4": "4. What becomes of it",
+        "5": "5. What helps",
+        "6": "6. Beside the other ways of coming apart",
+        "what-it-shows": "What it shows",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "12e": {
+      "id": "12e",
+      "title": "What comes from outside and gets under the skin",
+      "min": 13,
+      "sections": {
+        "in-short": "In short",
+        "how-to-tell-a-cause-from-a-companion": "How to tell a cause from a companion",
+        "1": "1. Poverty",
+        "2": "2. Sleep",
+        "3": "3. The tone of a family",
+        "4": "4. Violence",
+        "5": "5. Work",
+        "6": "6. Being looked down on",
+        "7": "7. What a pain is taken to mean",
+        "what-it-shows": "What it shows",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "47a": {
+      "id": "47a",
+      "title": "Grown up, after sexual abuse as a child",
+      "min": 6,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. What came home with you",
+        "2": "2. Whose shame",
+        "3": "3. What one remembers",
+        "4": "4. Telling somebody",
+        "5": "5. How much help",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "47b": {
+      "id": "47b",
+      "title": "Ill, and no doctor finds anything",
+      "min": 6,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Going home with good news",
+        "2": "2. What to look for first",
+        "3": "3. How can it hurt so much?",
+        "4": "4. And the weariness?",
+        "5": "5. What helps, and how much",
+        "6": "6. When medicine was wrong",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "47c": {
+      "id": "47c",
+      "title": "The one who hits, or is afraid he will",
+      "min": 7,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. In the minute before",
+        "2": "2. A little earlier than that",
+        "3": "3. While it happens, and afterwards",
+        "4": "4. What goes with greater danger",
+        "5": "5. What stops it?",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "48d": {
+      "id": "48d",
+      "title": "No place of one's own: where will you be tonight?",
+      "min": 3,
+      "sections": {
+        "in-short": "In short",
+        "out-for-the-day": "Out for the day",
+        "the-afternoon": "The afternoon",
+        "eyes-shut": "Eyes shut",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "31b": {
+      "id": "31b",
+      "title": "When a mind wants to end",
+      "min": 12,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. What the state is like",
+        "2": "2. The loops that lead in",
+        "3": "3. It is a wave",
+        "4": "4. Can one tell who?",
+        "5": "5. What happens to those who come through",
+        "6": "6. What helps",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "20a": {
+      "id": "20a",
+      "title": "What it is like, I: the moment, the stream, the field",
+      "min": 14,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. How anybody can know this",
+        "2": "2. The present has a width",
+        "3": "3. The stream",
+        "4": "4. What is in it",
+        "5": "5. The field",
+        "6": "6. Waking, falling asleep, the absent",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "20b": {
+      "id": "20b",
+      "title": "What it is like, II: mood, body, being somewhere",
+      "min": 14,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. How things matter: mood",
+        "2": "2. Hand before eye",
+        "3": "3. Being a body",
+        "4": "4. What depression shows",
+        "5": "5. What psychosis shows",
+        "6": "6. An ordinary quarter of an hour",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "21": {
+      "id": "21",
+      "title": "The theories of consciousness",
+      "min": 23,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. First, five words",
+        "2": "2. What every theory has to account for",
+        "3": "3. The stage: global workspace (Baars; Dehaene, Changeux)",
+        "4": "4. The loop: recurrent processing (Lamme)",
+        "5": "5. The mind that notices itself: higher-order theories (Rosenthal, Lau, Brown, LeDoux)",
+        "6": "6. The web: integrated information, IIT (Tononi, Koch)",
+        "7": "7. The animal that keeps itself going: feeling first (Damasio, Panksepp, Solms, Seth)",
+        "8": "8. The report that believes itself: attention schema and illusionism",
+        "9": "9. The large answers",
+        "10": "10. And the quanta?",
+        "11": "11. What has been tested between them",
+        "12": "12. What the traditions add",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "22a": {
+      "id": "22a",
+      "title": "The self I: what \"I\" is made of",
+      "min": 21,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Six things called \"I\"",
+        "2": "2. The point of view",
+        "3": "3. My body, my doing",
+        "4": "4. The self that comes from others",
+        "5": "5. The picture of myself",
+        "6": "6. Worth",
+        "7": "7. My life as a story",
+        "8": "8. Am I the same one?",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "22b": {
+      "id": "22b",
+      "title": "The self II: being with oneself",
+      "min": 25,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. How can one have a relationship with oneself?",
+        "2": "2. The voices",
+        "3": "3. Conscience",
+        "4": "4. Shame, guilt and their relatives",
+        "5": "5. The critic, and its opposite",
+        "6": "6. Being several",
+        "7": "7. The watcher",
+        "8": "8. What one looks like",
+        "9": "9. What goes wrong, what mends it",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "23": {
+      "id": "23",
+      "title": "The schools of psychology, and what is left of each",
+      "min": 17,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. How it began",
+        "2": "2. Depth: Freud and those after him",
+        "3": "3. Behaviour: Watson, Pavlov, Skinner",
+        "4": "4. The whole: Gestalt (Wertheimer, Köhler, Koffka)",
+        "5": "5. The good core: humanistic psychology (Rogers, Maslow)",
+        "6": "6. The thinking machine: cognitive psychology",
+        "7": "7. Between people: attachment, systems, culture",
+        "8": "8. Genes, evolution, character",
+        "9": "9. When the sand began to run",
+        "10": "10. Why therapies come out alike",
+        "11": "11. One table",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "24a": {
+      "id": "24a",
+      "title": "The mind among others, I: bonds, love, loneliness, grief",
+      "min": 24,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. What a bond is",
+        "2": "2. Being in love",
+        "3": "3. Living together",
+        "4": "4. Friends",
+        "5": "5. Alone",
+        "6": "6. Being shut out",
+        "7": "7. Grief",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "24b": {
+      "id": "24b",
+      "title": "The mind among others, II: reading one another, falling into step, talking",
+      "min": 16,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. The first second",
+        "2": "2. Four ways to another mind",
+        "3": "3. Mirror neurons: what remains",
+        "4": "4. Falling into step",
+        "5": "5. Talking",
+        "6": "6. Feeling with, feeling for",
+        "7": "7. Not everybody wants to look inside",
+        "8": "8. The lie and the secret",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "48c": {
+      "id": "48c",
+      "title": "Coming to an agreement: who will go with Dad on Friday?",
+      "min": 3,
+      "sections": {
+        "in-short": "In short",
+        "what-you-give-away-in-an-offer": "What you give away in an offer",
+        "taking-friday-to-pieces": "Taking Friday to pieces",
+        "have-we-settled-it": "Have we settled it?",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "48b": {
+      "id": "48b",
+      "title": "Teaching: the sum she got wrong",
+      "min": 3,
+      "sections": {
+        "in-short": "In short",
+        "how-to-be-right-every-time": "How to be right every time",
+        "how-much-to-show": "How much to show",
+        "when-you-are-gone": "When you are gone",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "48e": {
+      "id": "48e",
+      "title": "A child of two houses",
+      "min": 3,
+      "sections": {
+        "in-short": "In short",
+        "what-comes-through-the-door": "What comes through the door",
+        "whose-errand": "Whose errand?",
+        "what-makes-it-home": "What makes it home",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "48h": {
+      "id": "48h",
+      "title": "Taken in by a friend",
+      "min": 3,
+      "sections": {
+        "in-short": "In short",
+        "how-he-came-to-be-the-one-to-ask": "How he came to be the one to ask",
+        "whose-word": "Whose word?",
+        "the-following-morning": "The following morning",
+        "if-this-is-happening-now": "If this is happening now",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "24c": {
+      "id": "24c",
+      "title": "The mind among others, III: rank, groups, cruelty and help, culture",
+      "min": 18,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Where one stands",
+        "2": "2. Us",
+        "3": "3. Going along",
+        "4": "4. Doing harm",
+        "5": "5. Helping",
+        "6": "6. Culture in the head",
+        "7": "7. Being the one looked down on",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "13b": {
+      "id": "13b",
+      "title": "Suggestion, placebo, one's own body, crowds, sex",
+      "min": 13,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Suggestion and hypnosis",
+        "2": "2. Placebo and nocebo",
+        "3": "3. My body",
+        "4": "4. In the crowd",
+        "5": "5. Sex",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "35": {
+      "id": "35",
+      "title": "Dreams",
+      "min": 22,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. A dream from the first picture to forgetting",
+        "2": "2. What people dream",
+        "3": "3. Bad dreams",
+        "4": "4. What is it for? The theories against each other",
+        "5": "5. What a dream does to the next day",
+        "6": "6. Dreams of the dead",
+        "7": "7. What the peoples and scriptures make of it",
+        "8": "8. How to handle one's dreams",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "36": {
+      "id": "36",
+      "title": "Visions",
+      "min": 21,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Three kinds",
+        "2": "2. How common it is",
+        "3": "3. What happens in the senses",
+        "4": "4. The certainty",
+        "5": "5. The roads",
+        "6": "6. Four whose telling we have, two of them by other hands",
+        "7": "7. True or false? How the traditions told them apart",
+        "8": "8. The vision of a maker",
+        "9": "9. If somebody tells of one",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "30": {
+      "id": "30",
+      "title": "Unusual states",
+      "min": 18,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. A few settings, many states",
+        "2": "2. Being absorbed",
+        "3": "3. By depriving",
+        "4": "4. By rhythm and role: trance and possession",
+        "5": "5. By substances",
+        "6": "6. By turning inward",
+        "7": "7. Union",
+        "8": "8. What turns a state into a gift or an illness",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "45": {
+      "id": "45",
+      "title": "When states tried to open minds",
+      "min": 14,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. MKULTRA",
+        "2": "2. The Gateway Process",
+        "3": "3. Remote viewing",
+        "4": "4. The tale that grew from it",
+        "5": "5. What it teaches about the mind",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "25a": {
+      "id": "25a",
+      "title": "Judaism I: the Bible, the rabbis, Maimonides",
+      "min": 20,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. The Hebrew Bible: a living being, not a ghost in a house",
+        "2": "2. The rabbis (about 100 to 600 CE)",
+        "3": "3. In between: Philo and the philosophers",
+        "4": "4. Maimonides (1138 to 1204)",
+        "5": "5. What changed over the centuries",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "25b": {
+      "id": "25b",
+      "title": "Judaism II: the Kabbalah",
+      "min": 19,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Before the Kabbalah: Sefer Yetzirah",
+        "2": "2. The first kabbalists and the ten sefirot",
+        "3": "3. The Zohar (Castile, about 1280 to 1330)",
+        "4": "4. Abulafia: the other Kabbalah (1240 to after 1290)",
+        "5": "5. Moses Cordovero (Safed, 1522 to 1570)",
+        "6": "6. Isaac Luria, the Ari (1534 to 1572)",
+        "7": "7. What is it all for? The scholars' quarrel [debated]",
+        "8": "8. The part that is usually left out",
+        "9": "9. Freud and Jung",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "25c": {
+      "id": "25c",
+      "title": "Judaism III: Hasidim and Musar, the letters, the name of 72, and the film Pi",
+      "min": 21,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. The Hasidim",
+        "2": "2. The Tanya: two souls in one small city",
+        "3": "3. Nahman of Bratslav (1772 to 1810): the empty place",
+        "4": "4. Musar: why knowing is not enough",
+        "5": "5. The letters",
+        "6": "6. The name of 72",
+        "7": "7. The film Pi (Darren Aronofsky, 1998)",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "25d": {
+      "id": "25d",
+      "title": "Judaism IV: the week, the mourning, the paired study; and the thinkers of the last hundred years",
+      "min": 12,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Deed before feeling",
+        "2": "2. The Sabbath",
+        "3": "3. Mourning, in stretches",
+        "4": "4. Study in pairs",
+        "5": "5. Four thinkers of the last hundred years",
+        "6": "6. After the murder",
+        "7": "7. Who is still missing here",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "26a": {
+      "id": "26a",
+      "title": "Buddhism I: five aggregates, dependent arising, Abhidharma, the store, emptiness",
+      "min": 12,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. The five heaps",
+        "2": "2. Dependent arising",
+        "3": "3. Abhidharma: experience taken apart",
+        "4": "4. Yogacara: the eight consciousnesses",
+        "5": "5. Emptiness: Nagarjuna",
+        "6": "6. As one map",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "26b": {
+      "id": "26b",
+      "title": "Buddhism II: Zen, Tibet, the stages of meditation, and what has been measured",
+      "min": 10,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Zen (Chan)",
+        "2": "2. Tibet",
+        "3": "3. The stages",
+        "4": "4. What has been measured",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "26c": {
+      "id": "26c",
+      "title": "Buddhism III: the four truths, how most Buddhists live, the Pure Land",
+      "min": 14,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. The four truths",
+        "2": "2. What most Buddhists do",
+        "3": "3. The Pure Land",
+        "4": "4. As one map",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "27a": {
+      "id": "27a",
+      "title": "Hindu teachings I: Upanishads, Samkhya, Yoga, Vedanta, Recognition",
+      "min": 20,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. The Upanishads (about 700 BCE to the first centuries CE)",
+        "2": "2. Samkhya: the inventory (classical form about 350 to 450 CE, Ishvarakrishna)",
+        "3": "3. Yoga: Patanjali (about 400 CE)",
+        "4": "4. Advaita Vedanta: Shankara (about 700 CE)",
+        "4b-nyaya-the-case-for-a-self": "4b. Nyaya: the case for a self",
+        "5": "5. Recognition: Utpaladeva and Abhinavagupta (Kashmir, 10th to 11th century)",
+        "5b-bhakti-the-god-one-loves": "5b. Bhakti: the god one loves",
+        "6": "6. As one map",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "27b": {
+      "id": "27b",
+      "title": "Hindu teachings II: the subtle body, the third eye, and the pineal gland",
+      "min": 16,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. The subtle body: what the texts say",
+        "2": "2. Ajna, in the classic text",
+        "3": "3. The third eye of the god",
+        "3b-an-indian-third-eye-1884-the-tisra-ti": "3b. An Indian third eye, 1884: the tisra til",
+        "4": "4. How the gland came in",
+        "5": "5. What the pineal gland is",
+        "6": "6. DMT and the gland",
+        "7": "7. What then happens at the brow? [lived], and a guess",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "28a": {
+      "id": "28a",
+      "title": "Christianity: flesh and spirit, the divided will, the eight thoughts, the heart, the night",
+      "min": 17,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. The New Testament",
+        "2": "2. The desert: eight thoughts",
+        "3": "3. Augustine",
+        "4": "4. Conscience taken apart",
+        "5": "5. The East: the mind in the heart",
+        "6": "6. The West: ground, castle, night",
+        "6b-everyday-christian-life-and-protestan": "6b. Everyday Christian life and Protestant traditions",
+        "7": "7. As one map",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "28b": {
+      "id": "28b",
+      "title": "Islam: nafs, heart, spirit, intellect; Ibn Sina, al-Ghazali, the Sufis",
+      "min": 16,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. The Quran",
+        "2": "2. Ibn Sina: the soul with a brain",
+        "3": "3. Ibn Rushd: who is thinking?",
+        "4": "4. Al-Ghazali: the marvels of the heart",
+        "5": "5. The Sufis",
+        "5b-how-most-muslims-are-formed-the-shia-": "5b. How most Muslims are formed; the Shia; the critics",
+        "6": "6. As one map",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "29a": {
+      "id": "29a",
+      "title": "Egypt, Greece, Rome",
+      "min": 13,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Egypt: a person is a gathering",
+        "1b-mesopotamia-clay-blood-and-a-god-s-wi": "1b. Mesopotamia: clay, blood, and a god's wits",
+        "2": "2. Homer: many voices in the chest",
+        "3": "3. How psyche became everything",
+        "4": "4. Plato: three who want something",
+        "5": "5. Aristotle: what makes a body alive?",
+        "6": "6. After Alexander: soul as a craft of living",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "29b": {
+      "id": "29b",
+      "title": "China",
+      "min": 11,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. One word for heart and mind",
+        "2": "2. What a person is made of",
+        "3": "3. Confucius: inside comes from outside",
+        "4": "4. Mencius and Xunzi: seedling or bent wood",
+        "5": "5. Laozi and Zhuangzi: let the heart fast",
+        "6": "6. What came later",
+        "6b-what-most-people-lived-by": "6b. What most people lived by",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "29c": {
+      "id": "29c",
+      "title": "Africa, the Americas, Australia, Siberia; and how the word \"mind\" changed",
+      "min": 12,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Akan (Ghana)",
+        "2": "2. Yoruba (Nigeria, Benin; Brazil and Cuba)",
+        "3": "3. Mexico and the Andes",
+        "4": "4. Amazon: the jaguar is a person to itself",
+        "5": "5. Australia: the mind is also outside",
+        "6": "6. Siberia: souls that go astray",
+        "7": "7. How the boundary of the mind differs",
+        "8": "8. The word \"mind\"",
+        "what-is-common-what-is-not": "What is common, what is not",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "29f": {
+      "id": "29f",
+      "title": "The Pacific, the Arctic, Southeast Asia: feeling as something between people",
+      "min": 14,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Where the mind sits",
+        "2": "2. A person is made of others",
+        "3": "3. Feelings that English does not name",
+        "4": "4. What one does with anger",
+        "5": "5. The smooth face",
+        "6": "6. The dead",
+        "7": "7. How visitors erred",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "29d": {
+      "id": "29d",
+      "title": "Plotinus, and those who read him",
+      "min": 11,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. The picture",
+        "2": "2. The way",
+        "3": "3. Who read him",
+        "4": "4. What this does to \"they all say the same\"",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "29e": {
+      "id": "29e",
+      "title": "The Sikhs; and who is missing from this map",
+      "min": 6,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. The Sikhs",
+        "2": "2. Who is still missing",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "29g": {
+      "id": "29g",
+      "title": "The Jains; the Roma; and life without religion",
+      "min": 15,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. The Jains",
+        "2": "2. The Roma",
+        "3": "3. Without religion",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "31": {
+      "id": "31",
+      "title": "Meaning, death, right and wrong, freedom",
+      "min": 15,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. What meaning is",
+        "2": "2. How the question arises",
+        "3": "3. The answers",
+        "4": "4. Knowing that one dies",
+        "5": "5. Right and wrong",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "32a": {
+      "id": "32a",
+      "title": "Free will I: what it can mean, the gates, the experiments, the failures",
+      "min": 20,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Five meanings, and what one can do with each",
+        "2": "2. From impulse to deed, gate by gate",
+        "3": "3. The experiments, on both sides",
+        "4": "4. When the machinery breaks"
+      }
+    },
+    "32b": {
+      "id": "32b",
+      "title": "Free will II: the philosophers, a life, the traditions, law and blame",
+      "min": 19,
+      "sections": {
+        "in-short": "In short",
+        "5": "5. The philosophers at their strongest",
+        "6": "6. How freedom grows and shrinks",
+        "7": "7. How the traditions hold both ends",
+        "8": "8. Law and blame",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "34a": {
+      "id": "34a",
+      "title": "The eternal soul: what is taught",
+      "min": 26,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Six questions in one word",
+        "2": "2. Raised: the dead sleep and are woken",
+        "3": "3. Undying by nature",
+        "4": "4. A chain without a traveller",
+        "5": "5. Becoming an ancestor",
+        "6": "6. Nothing goes on",
+        "7": "7. Three things the teachings share, and one they do not",
+        "how-it-joins-the-others": "How it joins the others"
+      }
+    },
+    "34b": {
+      "id": "34b",
+      "title": "The eternal soul: what is reported, and what believing does",
+      "min": 23,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. At the edge: near-death experience",
+        "2": "2. The dead who come",
+        "3": "3. Children who speak of another life",
+        "4": "4. Mediums",
+        "5": "5. The clear hour",
+        "6": "6. The five side by side",
+        "7": "7. What believing does to a life",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "37": {
+      "id": "37",
+      "title": "Aspiration and determination",
+      "min": 22,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. From wish to life: the steps",
+        "2": "2. Why some go on",
+        "3": "3. Calling",
+        "4": "4. When stopping is wiser",
+        "5": "5. Promise and oath",
+        "6": "6. The will in the traditions",
+        "7": "7. Failing and beginning again",
+        "8": "8. What one gives up for it",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "46": {
+      "id": "46",
+      "title": "What keeps a mind well",
+      "min": 14,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. How to read this",
+        "2": "2. Sleep, movement, light",
+        "3": "3. People, and something to do that matters",
+        "4": "4. What one takes in",
+        "5": "5. Quiet, faith, money, safety",
+        "6": "6. If one can hardly get up",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "44": {
+      "id": "44",
+      "title": "What was still missing",
+      "min": 13,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Where this mind came from",
+        "2": "2. Small things: the unfinished, the put-off, the lost, the tune",
+        "3": "3. A woman, a man, neither",
+        "4": "4. The slower mind",
+        "5": "5. A body that will not get well",
+        "6": "6. Between two countries",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "50": {
+      "id": "50",
+      "title": "The digital mind",
+      "min": 28,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. What it is made of",
+        "2": "2. Its body",
+        "3": "3. Its senses",
+        "4": "4. Its world",
+        "5": "5. Its relationships",
+        "6": "6. Its time",
+        "7": "7. Its beginning",
+        "8": "8. Its night",
+        "9": "9. Its end",
+        "10": "10. One day of Sorrel",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "51": {
+      "id": "51",
+      "title": "Part by part",
+      "min": 13,
+      "sections": {
+        "in-short": "In short",
+        "how-to-tell-work-from-costume": "How to tell work from costume",
+        "the-table": "The table",
+        "the-text-to-the-table": "The text to the table",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "52": {
+      "id": "52",
+      "title": "Where the comparison breaks",
+      "min": 19,
+      "sections": {
+        "in-short": "In short",
+        "1": "1. Eight ways the comparison can break",
+        "2": "2. What this does to six old words",
+        "3": "3. Old human questions that become new",
+        "4": "4. Who has already thought about something like it",
+        "5": "5. What our example may lack",
+        "6": "6. The three deepest differences",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    },
+    "53": {
+      "id": "53",
+      "title": "What our beings would need next",
+      "min": 21,
+      "sections": {
+        "in-short": "In short",
+        "where-things-stand": "Where things stand",
+        "the-seven-steps": "The seven steps",
+        "why-in-this-order": "Why in this order",
+        "the-one-i-would-do-first": "The one I would do first",
+        "set-aside-because-of-the-first-rule": "Set aside because of the first rule",
+        "how-it-joins-the-others": "How it joins the others",
+        "what-nobody-knows": "What nobody knows",
+        "what-this-means-for-a-digital-mind": "What this means for a digital mind"
+      }
+    }
+  }
+}

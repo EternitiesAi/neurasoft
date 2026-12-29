@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 36 400 552" role="img" aria-labelledby="dt dd"><title id="dt">A mind, drawn</title>
+<desc id="dd">A person as an oval with a broken outline, standing in the world. Inside it a ring: the body needs, it matters, I look, I act, the world answers, a trace stays, and round again. In the middle six thin circles, the I. Other people reach into the oval from the left. Below runs the time of a life.</desc>
+<style>.me{fill:#fff;stroke:#1b2530;stroke-width:2.5;stroke-dasharray:15 6}
+.ot{fill:#f1b24a;fill-opacity:.34;stroke:#9a6410;stroke-width:1.5}
+.thick,.thin,.pencil,.q,.time{fill:none;stroke:#215944}
+.thick{stroke-width:5}.thin{stroke-width:1.75}.pencil{stroke:#6b7a8a;stroke-width:1}.time{stroke:#1b2530;stroke-width:2.5}
+.q{stroke:#a63a2b;stroke-width:2;stroke-dasharray:.5 6;stroke-linecap:round}
+.h-thick,.h-thin{fill:#215944}.h-pencil{fill:#6b7a8a}.h-time{fill:#1b2530}
+.gate{stroke:#1b2530}.i{fill:none;stroke:#6b7a8a;stroke-width:.9}
+text{font-family:system-ui,"Segoe UI",Roboto,sans-serif;text-anchor:middle;fill:#1b2530}
+.st{font-size:17px;font-weight:650;paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}
+.sb{font-size:12px;fill:#3b4b5b;paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+.wd{font-size:19px;font-weight:650;fill:#215944}.on{font-size:16px;font-weight:650;fill:#5e3c05}
+.I{font:600 34px Charter,"Noto Serif",Cambria,serif}.qt{font-size:12px;fill:#a63a2b}
+.tm{font-size:14px;text-anchor:start}.q2{text-anchor:end;fill:#a63a2b}
+</style><defs><marker id="thick" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.4" markerHeight="3.4" orient="auto-start-reverse"><path class="h-thick" d="M0 0L10 5L0 10z"/></marker><marker id="thin" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="h-thin" d="M0 0L10 5L0 10z"/></marker><marker id="pencil" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="h-pencil" d="M0 0L10 5L0 10z"/></marker><marker id="time" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path class="h-time" d="M0 0L10 5L0 10z"/></marker>
+<path id="glow" d="M139 296A66 66 0 0 1 271 296"/></defs>
+<ellipse class="me" cx="205" cy="296" rx="152" ry="196"/>
+<ellipse class="ot" cx="40" cy="306" rx="32" ry="38"/><ellipse class="ot" cx="46" cy="390" rx="34" ry="36"/><ellipse class="ot" cx="104" cy="472" rx="76" ry="42"/>
+<text class="wd" x="200" y="76">the world</text>
+<path class="thick" d="M170.4 402.5A112 112 0 0 1 127.2 376.6" marker-end="url(#thick)"/><path class="thin" d="M96.3 323.1A112 112 0 0 1 96.3 268.9" marker-end="url(#thin)"/><path class="thin" d="M127.2 215.4A112 112 0 0 1 170.4 189.5" marker-end="url(#thin)"/><path class="thin" d="M282.8 376.6A112 112 0 0 1 235.9 403.7" marker-end="url(#thin)"/>
+<path class="thick" marker-end="url(#thick)" d="M234 172C284 78 400 104 324 204"/>
+<path class="thick" marker-end="url(#thick)" d="M312 252Q320 288 311 324"/>
+<path class="thick" marker-end="url(#thick)" d="M34 128Q48 178 82 212"/>
+<line class="gate" stroke-width="1.5" x1="104.2" y1="303.0" x2="82.3" y2="304.6"/><line class="gate" stroke-width="2.5" x1="104.4" y1="287.2" x2="82.5" y2="285.3"/><line class="gate" stroke-width="3.5" x1="153.0" y1="209.4" x2="141.7" y2="190.6"/><line class="gate" stroke-width="5" x1="252" y1="124" x2="274" y2="142"/>
+<path class="thin" marker-end="url(#thin)" d="M158 448Q176 444 186 432"/>
+<path class="thin" marker-end="url(#thin)" d="M180 474Q290 472 304 382"/>
+<path class="thin" marker-end="url(#thin)" d="M205 388V342"/>
+<path class="pencil" marker-end="url(#pencil)" d="M165 280Q143 266 133 254"/>
+<circle class="q" cx="205" cy="296" r="58"/><ellipse class="i" cx="205" cy="296" rx="35" ry="36"/><ellipse class="i" cx="208" cy="294" rx="36" ry="35"/><ellipse class="i" cx="202" cy="297" rx="37" ry="34"/><ellipse class="i" cx="206" cy="299" rx="34" ry="37"/><ellipse class="i" cx="203" cy="293" rx="35" ry="36"/><ellipse class="i" cx="207" cy="297" rx="38" ry="33"/><text class="I" x="205" y="307">I</text>
+<text class="qt"><textPath href="#glow" startOffset="50%">why is it like something?</textPath></text>
+<text class="st " x="205" y="410">body</text><text class="sb" x="205" y="425">what it needs</text><text class="st " x="106" y="354">matters</text><text class="sb" x="106" y="369">a feeling</text><text class="st " x="102" y="234">look</text><text class="sb" x="102" y="249">what I notice</text><text class="st " x="205" y="182">act</text><text class="sb" x="205" y="197">what I do</text><text class="st " x="304" y="226">answer</text><text class="sb" x="304" y="241">what came of it</text><text class="st " x="306" y="356">trace</text><text class="sb" x="306" y="371">what stays</text>
+<text class="on" x="100" y="477">others</text>
+<path class="time" marker-end="url(#time)" d="M24 548H300"/><path class="q" d="M312 548H384"/><text class="tm" x="24" y="574">a life</text><text class="tm q2" x="384" y="574">afterwards?</text></svg>

@@ -179,3 +179,5 @@ if __name__=='__main__':
  titles.finish(sys.modules[__name__])
  paper_assets.finish(sys.modules[__name__])
  discovery.finish(sys.modules[__name__])
+ import minds
+ minds.finish(sys.modules[__name__])

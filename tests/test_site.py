@@ -21,7 +21,7 @@ class SiteTests(unittest.TestCase):
   articles=load_articles(ROOT)
   paper_pages={a['paper_url'] for a in articles if a.get('paper_url')}
   # +1: the film page /film/ (film.py, 12-10)
-  self.assertEqual(len(self.pages),37+1+1+1+len(articles)+len(paper_pages))
+  self.assertEqual(len(self.pages),37+1+1+1+len(articles)+len(paper_pages)+89)  # 86 chapters, title, short parts and sources
  def test_7_full_journal_notes(self):self.assertEqual(len(list((DIST/'journal').glob('*/index.html'))),7)
  def test_every_page_has_one_h1(self):
   for p,d in self.docs.items():self.assertEqual(sum(t=='h1' for t,a in d.tags),1,str(p))
@@ -95,7 +95,7 @@ class SiteTests(unittest.TestCase):
  def test_sitemap_xml(self):
   from articles import load_articles
   # +1: the film page /film/ (film.py, 12-10)
-  tree=ET.parse(DIST/'sitemap.xml');self.assertEqual(len(list(tree.getroot())),36+1+1+1+len(load_articles(ROOT)))
+  tree=ET.parse(DIST/'sitemap.xml');self.assertEqual(len(list(tree.getroot())),36+1+1+1+len(load_articles(ROOT))+89)  # 89 book routes
  def test_publish_directory(self):
   config=tomllib.loads((ROOT/'netlify.toml').read_text(encoding='utf-8'));self.assertEqual(config['build']['publish'],'dist')
  def test_csp(self):self.assertIn("default-src 'self'",(DIST/'_headers').read_text(encoding='utf-8'))
