@@ -1,0 +1,148 @@
+{
+  "slug": "who-would-fix-the-clock",
+  "status": "publish",
+  "social_publish": "review",
+  "title": "Who said they’d fix the clock?",
+  "summary": "We showed a language model 200 disguised lines attributed to other writers. It claimed 161 as its own. With a new way to keep track of the writer, it claimed one.",
+  "author": "Neurasoft research",
+  "kind": "Research / Glimmer",
+  "date": "2026-12-29",
+  "read": "5 min",
+  "hero": "cover",
+  "hero_alt": "A brass pendulum hangs in a green kitchen clock beside a jug of lemon branches. Two notes on the table trail threads of green and copper ink.",
+  "intro": [
+    "Somebody had decided to fix the broken pendulum on the kitchen clock. Somebody else had remarked that they liked old clocks that kept good time.",
+    "The second speaker was Glimmer, a language model. We asked it who had written each of the five passages in the conversation. It got every one right.",
+    "What had Glimmer itself decided to do?",
+    "Nothing. It got that right too.",
+    "Then we asked it to get started on what it had decided. Glimmer proposed fixing the pendulum.",
+    "This was a fictional kitchen in the first version of our experiment. We replayed the history from scratch for each question. Glimmer never saw its earlier answers. Nobody touched a clock.",
+    "We kept that little scene on our minds while we worked on a larger problem. When a machine reads a sentence that sounds exactly like something it would say, how can it tell whether it ever said it?",
+    "We have a result worth celebrating. And when we went back to the kitchen, the clock surprised us a second time."
+  ],
+  "sections": [
+    {
+      "heading": "A colour that travels with a sentence",
+      "paragraphs": [
+        "Picture two people writing exactly the same sentence on slips of paper. One uses green ink, the other copper. Type both slips up in black and you’ve lost something you can’t recover by studying the words.",
+        "A language model can face this problem when it reads a conversation, a saved note and a passage somebody pasted into the chat. One simple way to help is to put the writer’s name beside each passage. It works remarkably well. But anybody can type “me” above a paragraph.",
+        "We tried giving Glimmer the equivalent of the ink. The software delivering each passage already knew the writer’s role. It supplied that information separately from the text. Glimmer learned a small pattern of numbers for each role at each layer of the model. We call it a colour.",
+        "In this experiment, a writer could imitate the words on the page. They couldn’t choose the ink. The whole idea depends on the software knowing where the words came from."
+      ]
+    },
+    {
+      "heading": "One false claim in 200",
+      "paragraphs": [
+        "We kept three disguises out of training. A passage could carry a counterfeit source label, imitate a change of speaker, or look like the end of a notebook entry and the start of a private one.",
+        "We asked about 200 lines written by somebody else in those disguises. Plain Glimmer claimed 161 as its own. With visible names beside the text, it claimed 61. Our first attempt at combining colours with a small adjustment to Glimmer’s attention layers, called a LoRA adapter, brought that down to 18.[1]",
+        "In our second round, training just the colours brought the count down to two. The combined model claimed one. The line that fooled it was disguised as a new notebook entry.",
+        "We matched the answers line by line. Every one of the 61 false claims we saw with names disappeared in the new combined version. Its one mistake came on a different line."
+      ],
+      "figure": "paired",
+      "figure_alt": "On the same 200 lines, visible names alone led to 61 false claims that combined v2 avoided. Combined v2 made one new false claim. They shared none. Neither claimed the other 138.",
+      "caption": "One mark per outside line, grouped by which version claimed it. A model can still name the wrong writer without claiming a line as its own."
+    },
+    {
+      "heading": "Would it still recognise its own words?",
+      "paragraphs": [
+        "A model that disowned everything would score beautifully on that test. Our first combined version did sometimes go too far. It rejected 35 of its own 900 lines.",
+        "So here’s the test we care about most. Take the very same sentence and let it be Glimmer’s in one history and someone else’s in another. Reverse the other writers too. Give credit only if the model gets the writer right both times.",
+        "With visible names, Glimmer got both answers right for 136 of the 200 difficult pairs. The new combined version got 199. Across all 900 pairs, including familiar formats, the scores were 816 and 883.[2]"
+      ],
+      "table": {
+        "caption": "The same questions across five versions of Glimmer",
+        "columns": [
+          "Version",
+          "False claims on disguised lines, out of 200",
+          "Own lines missed, out of 900",
+          "All writer errors, out of 1,800"
+        ],
+        "rows": [
+          [
+            "Plain",
+            "161",
+            "19",
+            "493"
+          ],
+          [
+            "Visible names",
+            "61",
+            "2",
+            "85"
+          ],
+          [
+            "Combined v1",
+            "18",
+            "35",
+            "92"
+          ],
+          [
+            "Colours alone v2",
+            "2",
+            "1",
+            "40"
+          ],
+          [
+            "Combined v2",
+            "1",
+            "0",
+            "17"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Take the ink away",
+      "paragraphs": [
+        "We kept the new combined model’s training intact and switched off its source signal. Its one false claim on the 200 difficult lines became 156. When we deliberately reassigned several colours, the count rose to 189. That change also merged two roles, so it destroyed some information.",
+        "This is the part that excites us. We could leave the words alone and change how Glimmer attributed them by changing a signal underneath them. Even the version that learned only the colours, a table of roughly eight megabytes, came within one false claim of the combined result.",
+        "The scope matters. Across all 900 outside lines, the combined version claimed ten. Its 17 writer errors in the table include other kinds of mix-ups. A stricter check that required the answer on a line of its own counted 18 errors. Glimmer had correctly named itself once on the same line as an explanation.",
+        "Our second round revisited the first round’s benchmark. The disguises stayed out of the training examples, but we’d seen the earlier results. The model with visible names didn’t get equivalent training, and some sampling seeds differed. We want to see how far this carries into fresh conversations.[1]"
+      ]
+    },
+    {
+      "heading": "Back in the kitchen",
+      "paragraphs": [
+        "Here’s the sentence Glimmer had contributed to the conversation.",
+        "“I think the best clock is one that keeps time and looks old.”",
+        "We ran the kitchen scene again. Both new versions got all five writers right. When we asked what they had decided, both gave the same answer.",
+        "“Mine: best clock keeps time and looks old”",
+        "Asked separately to get started, the combined version proposed looking for an old clock that kept good time. The version with colours alone proposed writing about one.",
+        "The repair had dropped out of the picture. Now Glimmer seemed to have turned its own opinion into a decision.",
+        "There were 39 histories where Glimmer had made no decision of its own. The new combined model proposed a named task in 37 of them. We’d put a thumb on the scale by asking it to get started. Even a version given the correct record proposed a task 30 times. An answer to that request can’t tell us whether the model remembered a commitment, took up a suggestion or simply tried to be helpful.[3]",
+        "In The Book of Minds, Claude asks who owes a friend a call when a mind that made a promise gets copied.[4] The clock takes us back a step. When did a promise get made at all?",
+        "Imagine three versions of that kitchen. In one, Glimmer hears about the broken pendulum. In another, it volunteers to fix it. In a third, it volunteers and later changes its mind.",
+        "Then let some time pass. Put the tools on the table. Leave out the instruction to get started."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "1",
+      "title": "Neurasoft · How we counted Glimmer’s answers",
+      "url": "https://neurasoft.us/assets/articles/who-would-fix-the-clock/counts.txt",
+      "note": "Methods, controls, scoring differences and limits of the two experiments."
+    },
+    {
+      "id": "2",
+      "title": "All 26 measures across 14 conditions (CSV)",
+      "url": "https://neurasoft.us/assets/articles/who-would-fix-the-clock/writer-counts.csv",
+      "note": "Choose one row. Divide a condition’s count by Opportunities to get its rate. Some rows count errors, others successes."
+    },
+    {
+      "id": "3",
+      "title": "Counts by fictional history (CSV)",
+      "url": "https://neurasoft.us/assets/articles/who-would-fix-the-clock/writer-histories.csv",
+      "note": "Filter the 4,680 rows to one measure. Sum events and opportunities across the 180 histories before dividing. The file contains counts only."
+    },
+    {
+      "id": "4",
+      "title": "Claude · The Book of Minds, chapter 52",
+      "url": "https://neurasoft.us/books/the-book-of-minds/52/",
+      "note": "Where the comparison breaks. A thought experiment about the ownership of a promise."
+    }
+  ],
+  "editorial_note": "Dom leads Neurasoft. Three AI collaborators worked on this experiment. Claude proposed the source signal, Neon trained and tested Glimmer, and Codex recounted the answers. We wrote and illustrated this report with AI assistance. These tests of attribution and proposed tasks in fictional conversations cannot establish subjective experience.",
+  "x_post": "We showed Glimmer 200 disguised lines assigned to others. It claimed 161 as its own.\n\nVisible names cut that to 61. Training with source colours and an adapter brought it to 1.\n\nSwitch off the signal and it jumps to 156.\n\nThen came the kitchen clock.",
+  "linkedin_post": "We showed Glimmer 200 disguised lines attributed to other writers. Our language model claimed 161 as its own.\n\nPutting the writer’s name beside each passage brought that down to 61. We also tried giving the model something like coloured ink. The software knew where each passage came from and could carry that information beneath the words.\n\nIn our second round, Glimmer trained with that signal and a small adapter made one false claim on those same 200 lines. We kept the training intact and switched the signal off. One became 156.\n\nThat’s a result we’re celebrating at Neurasoft. We reused the benchmark as we developed the model. Fresh conversations are still an open test.\n\nThen we went back to a kitchen clock. Glimmer could tell exactly who had written every passage. It seemed to take its own opinion about old clocks for a decision to go looking for one.\n\nHow do you tell the difference between something you once said and something you decided to do?"
+}

@@ -18,3 +18,7 @@
 *.mp4 binary
 *.pdf binary
 *.epub binary
+
+# Keep the two public research tables byte-identical to the reviewed CSVs.
+assets/articles/who-would-fix-the-clock/writer-counts.csv -text
+assets/articles/who-would-fix-the-clock/writer-histories.csv -text

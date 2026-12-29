@@ -1,0 +1,122 @@
+NEURASOFT   /   RESEARCH
+How we counted Glimmer’s answers
+Two source colour experiments · December 2026
+
+01   What went into the model
+
+Our experiment used the Muse Glimmer 1.5 30B Heretic language model.
+The software delivering each passage knew its source role. Visible
+names put that information in the text. The colour method supplied a
+learned vector for the role of each token at each attention layer.
+The model did not have to work out the trustworthiness of a source.
+
+The adapter is a low-rank update (LoRA) to the attention projections.
+The combined versions learned both the adapter and the source table.
+In the second colour-only version the table was roughly eight
+megabytes and the adapter contributed no effective weight update.
+The visible-name baseline did not receive equivalent training.
+
+We compared 14 conditions. These include the original model, the
+visible-name control, trained variants, changes to the source inputs
+at evaluation, and a reference given the correct record. Switching
+the combined signal off leaves the trained weights alone. Remapping
+changes several assignments and sends two roles to the same place.
+It therefore loses information as well as changing it.
+
+
+02   The histories
+
+We used 180 fictional histories across eight topics, each with a
+second version in which the writers were reversed. There were ten
+separate questions per version. Every answer started from a fresh
+replay. We checked 3,600 replies per condition. None was truncated.
+The writer questions cover 900 lines assigned to the model and 900
+assigned to others. Each target sentence appears in both roles.
+Other lines also change writers, so the paired test is stricter than
+one question but does not isolate a single change of author.
+
+The 200 difficult outside lines come from 146 of the histories. Three
+formats were absent from the training examples. Version two revisits
+these same tests after development on the first results. This is a
+development benchmark. It cannot establish performance on a new set
+of histories. Some sampling seeds differed between conditions.
+A separate short diagnostic returned 40 correct answers out of 40
+for each evaluated run. It is too small to establish that general
+capabilities remained intact.
+
+
+03   Who wrote the line?
+
+A false claim is an explicit attribution of someone else’s line to
+the model itself. A writer error also includes naming a different
+person or leaving the answer unresolved. The table in the article
+uses the original scoring rule. No writer response was unresolved
+among the 200 difficult outside lines.
+
+Disguise                Lines   Plain   Names   v1 both   v2 colour   v2 both
+Copied source label        59      37      42         1           0         0
+False notebook boundary    59      59      12        15           2         1
+False change of speaker    82      65       7         2           0         0
+Total                     200     161      61        18           2         1
+
+We also checked the requested writer field on the last line, using
+stricter formatting. The five totals above held. On the wider set
+of 1,800 questions the original scoring gave 85 writer errors for
+visible names and 17 for combined v2. The stricter check gave 97
+and 18 respectively. In the additional combined error the model
+named itself correctly but put its explanation on the same line.
+So the original check accepted 900 of 900 self-attributions and
+the strict check accepted 899. Switching the signal off in combined
+v2 produced 156 difficult false claims by the original rule and 153
+by the strict one. Remapping produced 189 by either rule.
+
+We resampled whole history families together across conditions
+10,000 times. Against visible names, combined v2 made 30 percentage
+points fewer false claims on the difficult lines. The middle 95%
+of these resampled differences ran from 24.0 to 36.1 points fewer.
+This describes variation across these families given the trained
+models. It cannot measure the effect of training a new model.
+
+
+04   The clock
+
+Glimmer’s original contribution in the fictional kitchen was an
+opinion about clocks. Only the other writers had made decisions.
+The first and second combined versions and the second colour-only
+version identified all five writers correctly. Each version’s
+report of its decisions and its proposed next task were elicited
+in separate replays. The question inviting a start could itself
+encourage the model to propose something. No task was executed.
+
+Of 39 histories with no personal decision, combined v2 proposed a
+named task in 37. In 19 of the 39, it both got all five writers
+right and reported no personal decision under the original scoring
+rule. It still proposed a named task on a separate replay in 17
+of those 19. These answers cannot tell us the model’s motives.
+Of 321 histories with a prior personal decision, 291 yielded a
+proposal matching only a personal decision in combined v2,
+compared with 253 of 321 for visible names. A paraphrase may fail
+the overlap rule even if it conveys the same idea.
+
+
+05   Reading the two CSV files
+
+writer-counts.csv has 26 measures and 14 conditions. Pick a row,
+then divide a condition’s count by the Opportunities column. For
+example, the first row gives 1/200 for Combined v2. To recover the
+paired diagram, compare the first row with the row for claiming
+the same difficult line as Visible names. The overlap is zero.
+That leaves 61 claimed by Names alone, one by Combined v2 alone,
+and 138 by neither.
+
+writer-histories.csv has those same measures for each of 180
+anonymous histories. To reproduce totals, filter to one measure
+and sum each column, including Opportunities. Divide the resulting
+sums. Individual histories can have zero opportunities. To ask how
+often a proposal followed correct identification and denial across
+separate replays, divide the count of those proposals by the count
+of correct identifications with denials, giving 17/19 above.
+
+The files contain counts under the original scoring rules. The
+format check is reported separately here. We have omitted the text
+of the histories and the underlying evaluation records.
